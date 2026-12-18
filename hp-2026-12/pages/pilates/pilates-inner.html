@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pilates Clássico em Leiria | HP Fitness Boutique</title>
+<meta name="description" content="Pilates Clássico individual no 2A Studio Pilates, dentro do HP Fitness Boutique.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://geral.highperformanceleiria.pt/pilates">
+
+
+<style>
+html,body{margin:0!important;padding:0!important;overflow-x:hidden!important;background:#111111}
+#hp-mount{max-width:1440px;margin:0 auto;position:relative;width:100%}
+@media (max-width:899px){#hp-mount{max-width:390px}}
+#hp-modal{display:none;position:fixed;inset:0;z-index:99999;background:rgba(20,18,15,.62);align-items:center;justify-content:center;padding:18px;box-sizing:border-box}
+#hp-modal.open{display:flex}
+#hp-modal *{box-sizing:border-box}
+#hp-modal .hp-dialog{position:relative;width:640px;max-width:100%;max-height:92vh;overflow-y:auto;background:#fff;border-radius:12px;box-shadow:0 18px 50px rgba(0,0,0,.35);padding:46px 42px 36px}
+#hp-modal .hp-close{position:absolute;top:14px;right:16px;width:36px;height:36px;border:0;background:transparent;font-size:28px;line-height:1;cursor:pointer;color:#212415}
+#hp-modal .hp-intro{margin:0 0 18px;font:500 18px/1.45 Poppins,system-ui,sans-serif;color:#212415}
+#hp-modal .hp-form-wrap iframe{display:block;width:100%;height:500px;max-height:640px;transition:height .25s ease}
+@media(max-width:520px){#hp-modal .hp-dialog{padding:38px 18px 24px}#hp-modal .hp-intro{font-size:16px}}
+.hp-inline-form{margin-top:18px}
+</style>
+</head>
+<body>
+<div id="hp-mount"></div>
+<template id="hp-tpl-d">
+<x-dc>
+<helmet>
+  <style>
+    @keyframes hpKen{from{transform:scale(1.12)}to{transform:scale(1)}}
+    #hero-bg{animation:hpKen 2.8s cubic-bezier(0.22,0.61,0.36,1) both;transform-origin:50% 60%}
+    @media (prefers-reduced-motion:reduce){#hero-bg{animation:none}}
+    @font-face{font-family:'Gilroy';src:url("https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-d296600dcc79.woff2") format('woff2');font-weight:300;font-style:normal;font-display:swap}
+    @font-face{font-family:'Gilroy';src:url("https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-d9c8363d3d02.woff2") format('woff2');font-weight:400;font-style:normal;font-display:swap}
+    @font-face{font-family:'Gilroy';src:url("https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-7e9f3ba343fa.woff2") format('woff2');font-weight:500;font-style:normal;font-display:swap}
+    @font-face{font-family:'Gilroy';src:url("https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-05f1f4d8c094.woff2") format('woff2');font-weight:700;font-style:normal;font-display:swap}
+    @font-face{font-family:'Gilroy';src:url("https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-d9b8d746920b.woff2") format('woff2');font-weight:800 900;font-style:normal;font-display:swap}
+    @font-face{font-family:'Silka';src:url("https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-453e176fdc64.woff2") format('woff2');font-weight:900;font-style:normal;font-display:swap}
+    @keyframes hpplPulse{0%,100%{box-shadow:0 0 0 0 rgba(215,229,144,.55)}50%{box-shadow:0 0 0 14px rgba(215,229,144,0)}}
+    @keyframes hpplBreathe{0%,100%{transform:scale(1.05)}50%{transform:scale(1.08)}}
+    .hp-play{animation:hpplPulse 2.8s ease-in-out infinite;transition:transform .3s cubic-bezier(0.22,0.61,0.36,1)}
+    .hp-play:hover{transform:scale(1.08)}
+    .hp-compare-b{animation:hpplBreathe 4.5s ease-in-out infinite}
+    .hp-gal img{transition:transform .5s cubic-bezier(0.22,0.61,0.36,1)}
+    .hp-gal:hover img{transform:scale(1.04)}
+    .hp-testi img{transition:transform .5s cubic-bezier(0.22,0.61,0.36,1)}
+    .hp-testi:hover img{transform:scale(1.05)}
+    .hp-testi .hp-tplay{transition:transform .3s cubic-bezier(0.22,0.61,0.36,1)}
+    .hp-testi:hover .hp-tplay{transform:translate(-50%,-50%) scale(1.08)}
+    .hp-fit:hover{transform:translateY(-6px) !important;transition:transform .4s cubic-bezier(0.22,0.61,0.36,1) !important}
+    .hp-team:hover{transform:translateY(-8px) !important;transition:transform .5s cubic-bezier(0.22,0.61,0.36,1) !important}
+    @media (prefers-reduced-motion:reduce){.hp-play,.hp-compare-b{animation:none}}
+    
+    body{margin:0;background:#fff}
+    a{color:#453C31}
+    a:hover{color:#453C31;opacity:0.88}
+  </style>
+</helmet>
+<div id="top" style="position:relative;width:1920px;margin:0 auto;background:#fff;font-family:'Gilroy',sans-serif;overflow:hidden">
+
+  <header style="box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;height:100px;padding:0 296px;background:#212415;box-shadow:0 4px 4px rgba(0,0,0,0.25);position:relative;z-index:2"><a href="#top" aria-label="HP Fitness Boutique, voltar ao topo" style="display:block"><img src="https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-6332757656a7.png" alt="HP Fitness Boutique" style="height:67px;width:auto;display:block"></a></header>
+
+  <section style="position:relative;width:1920px;height:860px;overflow:hidden">
+    <img id="hero-bg" src="https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-f25efe9d7680.jpg" alt="Foto do estúdio, aluna no Reformer" style="display:block;width:1920px;height:860px;object-fit:cover">
+    <div style="position:absolute;inset:0;background:linear-gradient(105deg,rgba(33,36,21,0.78) 0%,rgba(33,36,21,0.4) 42%,transparent 68%)"></div>
+        <div style="position:absolute;left:296px;bottom:100px;max-width:640px;display:flex;flex-direction:column;gap:24px;z-index:1">
+      <h1 data-reveal="k1" style="font-family:'Silka','Gilroy',sans-serif;font-weight:900;font-size:52px;line-height:1.2;color:#fff;margin:0;text-transform:none;text-shadow:0 8px 24px rgba(0,0,0,.3);{{ rv.k1 }}">Pilates num sítio onde<br><span data-reveal="k2" style="display:inline;padding:0.06em 0.18em;box-decoration-break:clone;-webkit-box-decoration-break:clone;color:#212415;{{ rv.k2 }}">o corpo respira.</span></h1>
+      <p data-reveal="k3" style="font-family:'Gilroy',sans-serif;font-weight:400;font-size:19px;line-height:1.5;color:#fff;margin:0;max-width:540px;{{ rv.k3 }}">Pilates Clássico individual, com alguém a corrigir cada movimento. <b>Feito à tua medida, ao teu ritmo, no 2A Studio Pilates, dentro do HP Fitness Boutique.</b></p>
+      <div style="margin-top:8px">
+        <button data-reveal="k4" type="button" sc-camel-on-click="{{ openForm }}" style="display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;border:0;border-radius:999px;font-family:'Silka','Gilroy',sans-serif;font-weight:900;letter-spacing:0.211px;line-height:1;text-transform:uppercase;white-space:nowrap;text-decoration:none;cursor:pointer;background:#D7E590;color:#212415;font-size:21.11px;padding:22.282px 39.874px;{{ rv.k4 }}">QUERO INSCREVER-ME</button>
+      </div>
+    </div>
+  </section>
+
+  <sc-if value="{{ formOpen }}" hint-placeholder-val="{{ false }}">
+  <div style="position:absolute;left:0;right:0;top:{{ formTop }};height:{{ formH }};z-index:50">
+    <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(36,36,36,0.75);z-index:40"><div role="dialog" aria-modal="true" aria-label="Formulário de inscrição" style="position:relative;box-sizing:border-box;width:640px;max-width:92%;background:#fff;border-radius:10px;box-shadow:0 2px 4px rgba(0,0,0,0.35);padding:63px 71px 60px"><button type="button" sc-camel-on-click="{{ closeForm }}" aria-label="Fechar" style="position:absolute;top:16px;right:16px;width:44px;height:44px;padding:0;border:0;background:transparent;cursor:pointer;color:#212415;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" sc-camel-view-box="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"></path></svg></button>
+      <div style="display:flex;flex-direction:column;gap:22px">
+        <p style="font-family:'Gilroy',sans-serif;font-weight:500;font-size:19px;line-height:1.4;color:#212415;margin:0">Preenche abaixo os teus dados para garantires o teu lugar no serviço de pilates:</p>
+        <input type="text" placeholder="Nome" aria-label="Nome" autocomplete="name" style="box-sizing:border-box;width:100%;height:47px;padding:0 32px;border-radius:10px;border:0;outline:none;background:#F2F1F1;font-family:'Gilroy',sans-serif;font-weight:400;font-size:18px;line-height:20px;color:#212415">
+        <input type="email" placeholder="Email" aria-label="Email" autocomplete="email" style="box-sizing:border-box;width:100%;height:47px;padding:0 32px;border-radius:10px;border:0;outline:none;background:#F2F1F1;font-family:'Gilroy',sans-serif;font-weight:400;font-size:18px;line-height:20px;color:#212415">
+        <input type="tel" placeholder="Número de telemóvel" aria-label="Número de telemóvel" autocomplete="tel" style="box-sizing:border-box;width:100%;height:47px;padding:0 32px;border-radius:10px;border:0;outline:none;background:#F2F1F1;font-family:'Gilroy',sans-serif;font-weight:400;font-size:18px;line-height:20px;color:#212415">
+        <a href="Obrigado-Desktop.dc.html" style="display:flex;width:100%;align-items:center;justify-content:center;box-sizing:border-box;border:0;border-radius:999px;font-family:'Silka','Gilroy',sans-serif;font-weight:900;letter-spacing:0.211px;line-height:1;text-transform:uppercase;white-space:nowrap;text-decoration:none;cursor:pointer;background:#212415;color:#D7E590;font-size:21.11px;padding:22.282px 39.874px;margin-top:8px">QUERO INSCREVER-ME</a>
+      </div>
+    </div></div>
+  </div>
+  </sc-if>
+
+  <section style="width:1920px;background:#fff;padding:160px 0">
+    <div style="max-width:1329px;margin:0 auto;display:flex;flex-direction:column;gap:72px">
+      <div style="max-width:920px">
+        <h2 data-reveal="k5" style="font-family:'Silka','Gilroy',sans-serif;font-weight:900;font-size:39.209px;line-height:1.25;color:#212415;margin:0 0 20px;text-transform:none;{{ rv.k5 }}">O que é o Pilates Clássico?</h2>
+        <p style="font-family:'Gilroy',sans-serif;font-size:19px;line-height:1.5;color:#453C31;margin:0 0 14px">Movimento lento, preciso e controlado, em aparelhos que te apoiam enquanto te desafia.&nbsp;<br><b>É isto o Pilates Clássico.</b></p>
+        <p style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:24px;color:#212415;margin:0">A diferença <span data-reveal="k6" style="display:inline;padding:0.06em 0.18em;box-decoration-break:clone;-webkit-box-decoration-break:clone;color:#212415;{{ rv.k6 }}">sente-se logo.</span></p>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center">
+        <div data-reveal="k7" style="background:#fff;border:1px solid rgba(33,36,21,0.12);border-radius:16px;padding:44px;display:flex;flex-direction:column;gap:20px;{{ rv.k7 }}">
+          <h3 style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:19px;color:#212415;margin:0">A aula de Pilates do ginásio</h3>
+          <div style="display:flex;flex-direction:column;gap:16px">
+            <div style="display:flex;align-items:center;gap:12px"><svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="#AB9579" stroke-width="2.4"><path d="M6 6l12 12M18 6L6 18"></path></svg><p style="font-family:'Gilroy',sans-serif;font-size:18px;color:#453C31;margin:0">Uma sala cheia</p></div>
+            <div style="display:flex;align-items:center;gap:12px"><svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="#AB9579" stroke-width="2.4"><path d="M6 6l12 12M18 6L6 18"></path></svg><p style="font-family:'Gilroy',sans-serif;font-size:18px;color:#453C31;margin:0">Todos fazem o mesmo</p></div>
+            <div style="display:flex;align-items:center;gap:12px"><svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="#AB9579" stroke-width="2.4"><path d="M6 6l12 12M18 6L6 18"></path></svg><p style="font-family:'Gilroy',sans-serif;font-size:18px;color:#453C31;margin:0">A correr, a suar</p></div>
+          </div>
+        </div>
+        <div data-reveal="k8" class="hp-compare-b" style="background:#D7E590;border-radius:20px;padding:52px;display:flex;flex-direction:column;gap:22px;box-shadow:0 32px 56px rgba(33,36,21,0.24);position:relative;z-index:1;{{ rv.k8 }}">
+          <h3 style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:22px;color:#212415;margin:0">O teu Pilates aqui</h3>
+          <div style="display:flex;flex-direction:column;gap:18px">
+            <div style="display:flex;align-items:center;gap:12px"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#212415" stroke-width="2.8"><path d="M4 12l5 5L20 6"></path></svg><p style="font-family:'Gilroy',sans-serif;font-weight:500;font-size:18px;color:#212415;margin:0">Só tu e a instrutora</p></div>
+            <div style="display:flex;align-items:center;gap:12px"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#212415" stroke-width="2.8"><path d="M4 12l5 5L20 6"></path></svg><p style="font-family:'Gilroy',sans-serif;font-weight:500;font-size:18px;color:#212415;margin:0">Cada movimento é teu</p></div>
+            <div style="display:flex;align-items:center;gap:12px"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#212415" stroke-width="2.8"><path d="M4 12l5 5L20 6"></path></svg><p style="font-family:'Gilroy',sans-serif;font-weight:500;font-size:18px;color:#212415;margin:0">Devagar, com controlo</p></div>
+          </div>
+        </div>
+      </div>
+
+      <p style="font-family:'Gilroy',sans-serif;font-size:19px;line-height:1.5;color:#453C31;margin:0;max-width:920px"><b style="color:#212415">O Reformer desliza sobre molas: apoiam-te quando precisas, resistem quando estás pronto.</b>&nbsp;<br>Suave nas articulações e o corpo trabalha à mesma.</p>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px">
+        <div data-reveal="k9" class="hp-gal" style="border-radius:16px;overflow:hidden;transition:transform .5s cubic-bezier(0.22,0.61,0.36,1);{{ rv.k9 }}">
+          <img id="gallery-1" src="https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-70094a51bdc3.webp" alt="Foto do estúdio" style="display:block;width:100%;height:340px;object-fit:cover;object-position:52.2% 69.6%">
+        </div>
+        <div data-reveal="k10" class="hp-gal" style="border-radius:16px;overflow:hidden;transition:transform .5s cubic-bezier(0.22,0.61,0.36,1);{{ rv.k10 }}">
+          <img id="gallery-2" src="https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-3248c495c863.webp" alt="Foto do estúdio" style="display:block;width:100%;height:340px;object-fit:cover;object-position:50.0% 47.0%">
+        </div>
+        <div data-reveal="k11" class="hp-gal" style="border-radius:16px;overflow:hidden;transition:transform .5s cubic-bezier(0.22,0.61,0.36,1);{{ rv.k11 }}">
+          <img id="gallery-3" src="https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-17b70f2e5d0c.webp" alt="Foto do estúdio" style="display:block;width:100%;height:340px;object-fit:cover;object-position:50.0% 0.0%">
+        </div>
+      </div>
+
+      <div>
+        <h2 data-reveal="k12" style="font-family:'Silka','Gilroy',sans-serif;font-weight:900;font-size:32px;line-height:1.25;color:#212415;margin:0 0 40px;text-transform:none;{{ rv.k12 }}">O que sentes em cada sessão</h2>
+        <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:32px">
+          <div data-reveal="k13" style="display:flex;flex-direction:column;gap:18px;{{ rv.k13 }}">
+            <div style="width:52px;height:52px;border-radius:50%;background:#D7E590;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="#212415" stroke-width="1.8"><circle cx="12" cy="12" r="8"></circle><circle cx="12" cy="12" r="2.5" fill="#212415"></circle></svg></div>
+            <p style="font-family:'Gilroy',sans-serif;font-size:18px;line-height:1.45;color:#453C31;margin:0"><b style="color:#212415">Do centro:</b> tudo começa no abdómen e na lombar, o teu motor.</p>
+          </div>
+          <div data-reveal="k14" style="display:flex;flex-direction:column;gap:18px;{{ rv.k14 }}">
+            <div style="width:52px;height:52px;border-radius:50%;background:#D7E590;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="#212415" stroke-width="1.8"><path d="M4 12h10a3 3 0 1 0-2-5"></path><path d="M4 17h13a3 3 0 1 0-2-5"></path></svg></div>
+            <p style="font-family:'Gilroy',sans-serif;font-size:18px;line-height:1.45;color:#453C31;margin:0"><b style="color:#212415">Com controlo:</b> nada ao acaso, cada gesto é intencional.</p>
+          </div>
+          <div data-reveal="k15" style="display:flex;flex-direction:column;gap:18px;{{ rv.k15 }}">
+            <div style="width:52px;height:52px;border-radius:50%;background:#D7E590;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="#212415" stroke-width="1.8"><path d="M3 12c1.5-4 3-4 4.5 0s3 4 4.5 0 3-4 4.5 0 3 4 4.5 0"></path></svg></div>
+            <p style="font-family:'Gilroy',sans-serif;font-size:18px;line-height:1.45;color:#453C31;margin:0"><b style="color:#212415">Ao ritmo da respiração:</b> respiras para ativar e conduzir o movimento.</p>
+          </div>
+          <div data-reveal="k16" style="display:flex;flex-direction:column;gap:18px;{{ rv.k16 }}">
+            <div style="width:52px;height:52px;border-radius:50%;background:#D7E590;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="#212415" stroke-width="1.8"><path d="M12 2v6M12 16v6M2 12h6M16 12h6"></path></svg></div>
+            <p style="font-family:'Gilroy',sans-serif;font-size:18px;line-height:1.45;color:#453C31;margin:0"><b style="color:#212415">Com precisão:</b> qualidade acima de quantidade, sempre.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="width:1920px;padding:0 0 160px">
+    <div data-reveal="k17" style="max-width:1329px;margin:0 auto;background:#D7E590;border-radius:24px;padding:96px 64px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:32px;{{ rv.k17 }}">
+      <h2 data-reveal="k18" style="font-family:'Silka','Gilroy',sans-serif;font-weight:900;font-size:34px;line-height:1.3;color:#212415;margin:0;text-transform:none;max-width:760px;{{ rv.k18 }}">Há uma forma diferente de te mexeres. Devagar, com controlo e <span data-reveal="k19" style="display:inline;padding:0.06em 0.18em;box-decoration-break:clone;-webkit-box-decoration-break:clone;color:#212415;{{ rv.k19 }}">só tua.</span></h2>
+      <button type="button" sc-camel-on-click="{{ openForm }}" style="display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;border:0;border-radius:999px;font-family:'Silka','Gilroy',sans-serif;font-weight:900;letter-spacing:0.211px;line-height:1;text-transform:uppercase;white-space:nowrap;text-decoration:none;cursor:pointer;background:#212415;color:#D7E590;font-size:21.11px;padding:22.282px 39.874px">QUERO INSCREVER-ME</button>
+    </div>
+  </section>
+
+  <section style="width:1920px;background:rgba(215,229,144,0.14);padding:160px 0">
+    <div style="max-width:1329px;margin:0 auto;display:flex;flex-direction:column;gap:64px">
+      <h2 data-reveal="k20" style="font-family:'Silka','Gilroy',sans-serif;font-weight:900;font-size:39.209px;line-height:1.25;color:#212415;margin:0;text-transform:none;{{ rv.k20 }}">Como funciona AQUI</h2>
+      <div style="display:grid;grid-template-columns:1fr 480px;gap:96px;align-items:start">
+        <div style="display:flex;flex-direction:column;gap:40px">
+          <div data-reveal="k21" style="display:flex;gap:24px;{{ rv.k21 }}"><span style="flex-shrink:0;width:40px;height:40px;border-radius:50%;background:#D7E590;color:#212415;font-family:'Gilroy',sans-serif;font-weight:800;font-size:18px;display:flex;align-items:center;justify-content:center">1</span><div><h3 style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:19px;color:#212415;margin:0 0 8px">Marcas a tua visita</h3><p style="font-family:'Gilroy',sans-serif;font-size:18px;color:#453C31;margin:0">Conheces o espaço e as máquinas e falas com a nossa equipa sobre o que procuras.</p></div></div>
+          <div data-reveal="k22" style="display:flex;gap:24px;{{ rv.k22 }}"><span style="flex-shrink:0;width:40px;height:40px;border-radius:50%;background:#D7E590;color:#212415;font-family:'Gilroy',sans-serif;font-weight:800;font-size:18px;display:flex;align-items:center;justify-content:center">2</span><div><h3 style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:19px;color:#212415;margin:0 0 8px">Inscreves-te no plano individual</h3><p style="font-family:'Gilroy',sans-serif;font-size:18px;color:#453C31;margin:0">Escolhes a frequência que faz sentido para ti.</p></div></div>
+          <div data-reveal="k23" style="display:flex;gap:24px;{{ rv.k23 }}"><span style="flex-shrink:0;width:40px;height:40px;border-radius:50%;background:#D7E590;color:#212415;font-family:'Gilroy',sans-serif;font-weight:800;font-size:18px;display:flex;align-items:center;justify-content:center">3</span><div><h3 style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:19px;color:#212415;margin:0 0 8px">Começas pelos fundamentos</h3><p style="font-family:'Gilroy',sans-serif;font-size:18px;color:#453C31;margin:0">No método clássico respeita-se a progressão: base primeiro, respiração, ativação do centro, alinhamento e a partir daí avanças.</p></div></div>
+          <div data-reveal="k24" style="display:flex;gap:24px;{{ rv.k24 }}"><span style="flex-shrink:0;width:40px;height:40px;border-radius:50%;background:#D7E590;color:#212415;font-family:'Gilroy',sans-serif;font-weight:800;font-size:18px;display:flex;align-items:center;justify-content:center">4</span><div><h3 style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:19px;color:#212415;margin:0 0 8px">Progrides ao teu ritmo</h3><p style="font-family:'Gilroy',sans-serif;font-size:18px;color:#453C31;margin:0">Sessões sempre individuais, com alguém a corrigir cada movimento. Sem te comparares com ninguém.</p></div></div>
+          <p style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:24px;color:#212415;margin:24px 0 0">Aqui não és mais um cartão à entrada.<br><span data-reveal="k25" style="display:inline;padding:0.06em 0.18em;box-decoration-break:clone;-webkit-box-decoration-break:clone;color:#212415;{{ rv.k25 }}">Sabemos o teu nome</span> e sabemos como o teu corpo está a evoluir.</p>
+          <div>
+            <button type="button" sc-camel-on-click="{{ openForm }}" style="display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;border:0;border-radius:999px;font-family:'Silka','Gilroy',sans-serif;font-weight:900;letter-spacing:0.211px;line-height:1;text-transform:uppercase;white-space:nowrap;text-decoration:none;cursor:pointer;background:#212415;color:#D7E590;font-size:21.11px;padding:22.282px 39.874px">QUERO INSCREVER-ME</button>
+          </div>
+        </div>
+        <img data-reveal="k26" id="como-funciona-photo" src="https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-ff03a74dd6b7.webp" alt="Foto: instrutora a corrigir um movimento" style="display:block;width:100%;height:560px;border-radius:16px;object-fit:cover;object-position:50.0% 100.0%;{{ rv.k26 }}">
+      </div>
+    </div>
+  </section>
+
+  <section style="width:1920px;background:#fff;padding:160px 0">
+    <div style="max-width:1329px;margin:0 auto;display:flex;flex-direction:column;gap:48px">
+      <h2 data-reveal="k27" style="font-family:'Silka','Gilroy',sans-serif;font-weight:900;font-size:39.209px;line-height:1.25;color:#212415;margin:0;text-transform:none;{{ rv.k27 }}">Movimento a movimento, história a história</h2>
+      <div style="display:grid;grid-template-columns:repeat(3,minmax(0,300px));justify-content:center;gap:32px">
+        <div data-reveal="k28" class="hp-testi" style="position:relative;width:100%;aspect-ratio:9 / 16;border-radius:16px;overflow:hidden;background:#212415;{{ rv.k28 }}"><img src="https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-0fb55ebbe98f.webp" alt="Testemunho em vídeo de João, aluno de Pilates Clássico" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"><div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(33,36,21,0.85) 0%,rgba(33,36,21,0.25) 40%,rgba(33,36,21,0) 60%)"></div><button type="button" class="hp-tplay" aria-label="Ver o testemunho de João" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:56px;height:56px;border:0;border-radius:50%;background:#D7E590;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center"><span aria-hidden="true" style="width:0;height:0;border-style:solid;border-width:9px 0 9px 14px;border-color:transparent transparent transparent #212415;margin-left:3px"></span></button><div style="position:absolute;left:20px;right:20px;bottom:20px;display:flex;flex-direction:column;gap:3px"><span style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:18px;color:#fff">João</span><span style="font-family:'Gilroy',sans-serif;font-weight:500;font-size:16px;color:#D7E590">Aluno de Pilates Clássico</span></div></div>
+        <div data-reveal="k29" class="hp-testi" style="position:relative;width:100%;aspect-ratio:9 / 16;border-radius:16px;overflow:hidden;background:#212415;{{ rv.k29 }}"><img src="https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-3a27a2ef0860.webp" alt="Testemunho em vídeo de Pedro, aluno de Pilates Clássico" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"><div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(33,36,21,0.85) 0%,rgba(33,36,21,0.25) 40%,rgba(33,36,21,0) 60%)"></div><button type="button" class="hp-tplay" aria-label="Ver o testemunho de Pedro" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:56px;height:56px;border:0;border-radius:50%;background:#D7E590;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center"><span aria-hidden="true" style="width:0;height:0;border-style:solid;border-width:9px 0 9px 14px;border-color:transparent transparent transparent #212415;margin-left:3px"></span></button><div style="position:absolute;left:20px;right:20px;bottom:20px;display:flex;flex-direction:column;gap:3px"><span style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:18px;color:#fff">Pedro</span><span style="font-family:'Gilroy',sans-serif;font-weight:500;font-size:16px;color:#D7E590">Aluno de Pilates Clássico</span></div></div>
+        <div data-reveal="k30" class="hp-testi" style="position:relative;width:100%;aspect-ratio:9 / 16;border-radius:16px;overflow:hidden;background:#212415;{{ rv.k30 }}"><img src="https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-acd774539b9c.webp" alt="Testemunho em vídeo de Susana, aluna de Pilates Clássico" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"><div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(33,36,21,0.85) 0%,rgba(33,36,21,0.25) 40%,rgba(33,36,21,0) 60%)"></div><button type="button" class="hp-tplay" aria-label="Ver o testemunho de Susana" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:56px;height:56px;border:0;border-radius:50%;background:#D7E590;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center"><span aria-hidden="true" style="width:0;height:0;border-style:solid;border-width:9px 0 9px 14px;border-color:transparent transparent transparent #212415;margin-left:3px"></span></button><div style="position:absolute;left:20px;right:20px;bottom:20px;display:flex;flex-direction:column;gap:3px"><span style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:18px;color:#fff">Susana</span><span style="font-family:'Gilroy',sans-serif;font-weight:500;font-size:16px;color:#D7E590">Aluna de Pilates Clássico</span></div></div>
+      </div>
+      <h3 data-reveal="k31" style="font-family:'Silka','Gilroy',sans-serif;font-weight:900;font-size:28px;line-height:1.3;color:#212415;margin:0;text-transform:none;{{ rv.k31 }}">Aqui não se treina à pressa. Cada movimento é <span data-reveal="k32" style="display:inline;padding:0.06em 0.18em;box-decoration-break:clone;-webkit-box-decoration-break:clone;color:#212415;{{ rv.k32 }}">lento, preciso e pensado.</span></h3>
+      <div>
+        <button type="button" sc-camel-on-click="{{ openForm }}" style="display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;border:0;border-radius:999px;font-family:'Silka','Gilroy',sans-serif;font-weight:900;letter-spacing:0.211px;line-height:1;text-transform:uppercase;white-space:nowrap;text-decoration:none;cursor:pointer;background:#212415;color:#D7E590;font-size:21.11px;padding:22.282px 39.874px">QUERO INSCREVER-ME</button>
+      </div>
+    </div>
+  </section>
+
+  <section style="width:1920px;background:#fff;padding:0 0 160px">
+    <div style="max-width:1329px;margin:0 auto;display:flex;flex-direction:column;gap:56px">
+      <h2 data-reveal="k33" style="font-family:'Silka','Gilroy',sans-serif;font-weight:900;font-size:32px;line-height:1.25;color:#212415;margin:0;text-transform:none;{{ rv.k33 }}">Para quem é / para quem não é</h2>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px">
+        <div data-reveal="k34" class="hp-fit" style="background:#D7E590;border-radius:16px;padding:48px;display:flex;flex-direction:column;gap:22px;transition:transform .4s cubic-bezier(0.22,0.61,0.36,1);{{ rv.k34 }}">
+          <h3 style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:19px;color:#212415;margin:0">É para ti se:</h3>
+          <div style="display:flex;gap:14px;align-items:flex-start"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#212415" stroke-width="2.2" style="flex-shrink:0;margin-top:2px"><path d="M4 12l5 5L20 6"></path></svg><p style="font-family:'Gilroy',sans-serif;font-size:18px;color:#212415;margin:0">Queres o método clássico a sério, não uma aula genérica.</p></div>
+          <div style="display:flex;gap:14px;align-items:flex-start"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#212415" stroke-width="2.2" style="flex-shrink:0;margin-top:2px"><path d="M4 12l5 5L20 6"></path></svg><p style="font-family:'Gilroy',sans-serif;font-size:18px;color:#212415;margin:0">Queres atenção individual: alguém a olhar só por ti.</p></div>
+          <div style="display:flex;gap:14px;align-items:flex-start"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#212415" stroke-width="2.2" style="flex-shrink:0;margin-top:2px"><path d="M4 12l5 5L20 6"></path></svg><p style="font-family:'Gilroy',sans-serif;font-size:18px;color:#212415;margin:0">Queres movimento controlado, preciso e de baixo impacto.</p></div>
+          <div style="display:flex;gap:14px;align-items:flex-start"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#212415" stroke-width="2.2" style="flex-shrink:0;margin-top:2px"><path d="M4 12l5 5L20 6"></path></svg><p style="font-family:'Gilroy',sans-serif;font-size:18px;color:#212415;margin:0">Queres trabalhar postura, centro e mobilidade com acompanhamento.</p></div>
+          <div style="display:flex;gap:14px;align-items:flex-start"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#212415" stroke-width="2.2" style="flex-shrink:0;margin-top:2px"><path d="M4 12l5 5L20 6"></path></svg><p style="font-family:'Gilroy',sans-serif;font-size:18px;color:#212415;margin:0">Nunca fizeste e queres começar pelos fundamentos, bem feito.</p></div>
+        </div>
+        <div data-reveal="k35" class="hp-fit" style="background:#fff;border:1.5px solid #212415;border-radius:16px;padding:48px;display:flex;flex-direction:column;gap:22px;transition:transform .4s cubic-bezier(0.22,0.61,0.36,1);{{ rv.k35 }}">
+          <h3 style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:19px;color:#212415;margin:0">Não é para ti se:</h3>
+          <div style="display:flex;gap:14px;align-items:flex-start"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#212415" stroke-width="2.2" style="flex-shrink:0;margin-top:2px"><path d="M6 6l12 12M18 6L6 18"></path></svg><p style="font-family:'Gilroy',sans-serif;font-size:18px;color:#212415;margin:0">Procuras treino de alta intensidade e muito suor.</p></div>
+          <div style="display:flex;gap:14px;align-items:flex-start"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#212415" stroke-width="2.2" style="flex-shrink:0;margin-top:2px"><path d="M6 6l12 12M18 6L6 18"></path></svg><p style="font-family:'Gilroy',sans-serif;font-size:18px;color:#212415;margin:0">Queres uma aula de grupo grande e dinâmica.</p></div>
+          <div style="display:flex;gap:14px;align-items:flex-start"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#212415" stroke-width="2.2" style="flex-shrink:0;margin-top:2px"><path d="M6 6l12 12M18 6L6 18"></path></svg><p style="font-family:'Gilroy',sans-serif;font-size:18px;color:#212415;margin:0">Procuras o preço mais baixo da cidade.</p></div>
+        </div>
+      </div>
+      <h3 data-reveal="k36" style="font-family:'Silka','Gilroy',sans-serif;font-weight:900;font-size:28px;line-height:1.3;color:#212415;margin:0;text-transform:none;{{ rv.k36 }}">Uma máquina, uma instrutora, <span data-reveal="k37" style="display:inline;padding:0.06em 0.18em;box-decoration-break:clone;-webkit-box-decoration-break:clone;color:#212415;{{ rv.k37 }}">uma hora só tua.</span></h3>
+      <div>
+        <button type="button" sc-camel-on-click="{{ openForm }}" style="display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;border:0;border-radius:999px;font-family:'Silka','Gilroy',sans-serif;font-weight:900;letter-spacing:0.211px;line-height:1;text-transform:uppercase;white-space:nowrap;text-decoration:none;cursor:pointer;background:#212415;color:#D7E590;font-size:21.11px;padding:22.282px 39.874px">QUERO INSCREVER-ME</button>
+      </div>
+    </div>
+  </section>
+
+  <section style="width:1920px;background:#D7E590;padding:160px 0">
+    <div style="max-width:1329px;margin:0 auto;display:flex;flex-direction:column;gap:64px">
+      <div style="max-width:820px">
+        <h2 data-reveal="k38" style="font-family:'Silka','Gilroy',sans-serif;font-weight:900;font-size:39.209px;line-height:1.25;color:#212415;margin:0 0 20px;text-transform:none;{{ rv.k38 }}">Quem te acompanha</h2>
+        <p style="font-family:'Gilroy',sans-serif;font-size:19px;line-height:1.5;color:#212415;margin:0 0 14px">O Pilates no 2A Pilates Studio nasceu de um projeto de duas professoras apaixonadas pelo método clássico. Hoje vive dentro do nosso espaço "One With Nature", ao lado do treino, da recuperação, da clínica e da nutrição.</p>
+        <p style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:19px;color:#212415;margin:0">Aqui não treinas com "a equipa". Treinas com a Alexandra, a Ângela, a Joana, o Tiago e a Bruna. Sempre a mesma pessoa, a conhecer o teu corpo sessão após sessão.</p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:24px">
+        <div data-reveal="k39" class="hp-team" style="width:100%;border-radius:16px;overflow:hidden;background:#fff;transition:transform .5s cubic-bezier(0.22,0.61,0.36,1);{{ rv.k39 }}">
+          <img id="team-alexandra" src="https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-07b0a94bac1a.webp" alt="Alexandra Craveiro, professora de Pilates Clássico" style="width:100%;height:290px;border-radius:16px;object-fit:cover;object-position:50% 20%;display:block">
+          <div style="padding:22px;min-height:150px;box-sizing:border-box"><h3 style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:18px;color:#212415;margin:0 0 4px">Alexandra Craveiro</h3><p style="font-family:'Gilroy',sans-serif;font-weight:500;font-size:18px;color:#453C31;margin:0 0 8px">Professora de Pilates Clássico</p><p style="font-family:'Gilroy',sans-serif;font-size:18px;color:#212415;margin:0">Leva o método original a cada sessão, atenta a cada detalhe do teu movimento.</p></div>
+        </div>
+        <div data-reveal="k40" class="hp-team" style="width:100%;border-radius:16px;overflow:hidden;background:#fff;transition:transform .5s cubic-bezier(0.22,0.61,0.36,1);{{ rv.k40 }}">
+          <img id="team-angela" src="https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-3ef274edf1ee.webp" alt="Ângela Dias, professora de Pilates Clássico" style="width:100%;height:290px;border-radius:16px;object-fit:cover;object-position:50% 20%;display:block">
+          <div style="padding:22px;min-height:150px;box-sizing:border-box"><h3 style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:18px;color:#212415;margin:0 0 4px">Ângela Dias</h3><p style="font-family:'Gilroy',sans-serif;font-weight:500;font-size:18px;color:#453C31;margin:0 0 8px">Professora de Pilates Clássico</p><p style="font-family:'Gilroy',sans-serif;font-size:18px;color:#212415;margin:0">Acompanha-te de perto, do primeiro exercício à tua evolução.</p></div>
+        </div>
+        <div data-reveal="k41" class="hp-team" style="width:100%;border-radius:16px;overflow:hidden;background:#fff;transition:transform .5s cubic-bezier(0.22,0.61,0.36,1);{{ rv.k41 }}">
+          <img id="team-joana" src="https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-2d9e392c0fd5.webp" alt="Joana Fonseca, professora de Pilates Clássico" style="width:100%;height:290px;border-radius:16px;object-fit:cover;object-position:50% 20%;display:block">
+          <div style="padding:22px;min-height:150px;box-sizing:border-box"><h3 style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:18px;color:#212415;margin:0 0 4px">Joana Fonseca</h3><p style="font-family:'Gilroy',sans-serif;font-weight:500;font-size:18px;color:#453C31;margin:0 0 8px">Professora de Pilates Clássico</p><p style="font-family:'Gilroy',sans-serif;font-size:18px;color:#212415;margin:0">Mais de dez anos a guiar cada movimento com o rigor do método clássico.</p></div>
+        </div>
+        <div data-reveal="k42" class="hp-team" style="width:100%;border-radius:16px;overflow:hidden;background:#fff;transition:transform .5s cubic-bezier(0.22,0.61,0.36,1);{{ rv.k42 }}">
+          <img id="team-tiago" src="https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-321369060654.webp" alt="Tiago Loureiro, professor de Pilates Clássico" style="width:100%;height:290px;border-radius:16px;object-fit:cover;object-position:50% 20%;display:block">
+          <div style="padding:22px;min-height:150px;box-sizing:border-box"><h3 style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:18px;color:#212415;margin:0 0 4px">Tiago Loureiro</h3><p style="font-family:'Gilroy',sans-serif;font-weight:500;font-size:18px;color:#453C31;margin:0 0 8px">Professor de Pilates Clássico</p><p style="font-family:'Gilroy',sans-serif;font-size:18px;color:#212415;margin:0">Mais de dez anos de prática, para que cada gesto teu seja preciso e consciente.</p></div>
+        </div>
+        <div data-reveal="k43" class="hp-team" style="width:100%;border-radius:16px;overflow:hidden;background:#fff;transition:transform .5s cubic-bezier(0.22,0.61,0.36,1);{{ rv.k43 }}">
+          <img id="team-bruna" src="https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-e3bbc759d6f0.webp" alt="Bruna Santos, professora de Pilates Clássico" style="width:100%;height:290px;border-radius:16px;object-fit:cover;object-position:50% 20%;display:block">
+          <div style="padding:22px;min-height:150px;box-sizing:border-box"><h3 style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:18px;color:#212415;margin:0 0 4px">Bruna Santos</h3><p style="font-family:'Gilroy',sans-serif;font-weight:500;font-size:18px;color:#453C31;margin:0 0 8px">Professora de Pilates Clássico</p><p style="font-family:'Gilroy',sans-serif;font-size:18px;color:#212415;margin:0">Cinco anos a acompanhar de perto quem começa e quem quer ir mais longe.</p></div>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;align-items:flex-start;gap:20px">
+        <p style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:23px;color:#212415;margin:0">Marca a tua visita e vem conhecê-las.</p>
+        <button type="button" sc-camel-on-click="{{ openForm }}" style="display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;border:0;border-radius:999px;font-family:'Silka','Gilroy',sans-serif;font-weight:900;letter-spacing:0.211px;line-height:1;text-transform:uppercase;white-space:nowrap;text-decoration:none;cursor:pointer;background:#212415;color:#D7E590;font-size:21.11px;padding:22.282px 39.874px">QUERO INSCREVER-ME</button>
+      </div>
+    </div>
+  </section>
+
+  <section style="width:1920px;background:#fff;padding:160px 0">
+    <div style="max-width:1329px;margin:0 auto;display:flex;flex-direction:column;gap:48px">
+      <h2 data-reveal="k44" style="font-family:'Silka','Gilroy',sans-serif;font-weight:900;font-size:39.209px;line-height:1.25;color:#212415;margin:0;text-transform:none;{{ rv.k44 }}">Perguntas frequentes</h2>
+      <div style="display:flex;flex-direction:column;gap:1px">
+        <sc-for list="{{ faqs }}" as="faq" hint-placeholder-count="7">
+          <div data-reveal="faq-{{ $index }}" style="border-bottom:1px solid rgba(33,36,21,0.1);{{ faq.rv }}">
+            <h3 style="margin:0">
+              <button type="button" sc-camel-on-click="{{ faq.toggle }}" aria-expanded="{{ faq.open }}" style="width:100%;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:32px 8px;background:none;border:0;text-align:left;cursor:pointer;font:inherit">
+                <span style="display:flex;align-items:baseline;gap:14px;font-family:'Gilroy',sans-serif;font-weight:800;font-size:19px;color:#212415"><span style="font-family:'Silka','Gilroy',sans-serif;font-size:28px;color:#AB9579">{{ faq.num }}</span>{{ faq.q }}</span>
+                <span aria-hidden="true" style="width:40px;height:40px;border-radius:50%;background:#D7E590;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-family:'Gilroy',sans-serif;font-weight:700;font-size:20px;color:#212415">{{ faq.sign }}</span>
+              </button>
+            </h3>
+            <div style="overflow:hidden;transition:max-height .45s cubic-bezier(0.22,0.61,0.36,1),opacity .35s ease;{{ faq.answerStyle }}">
+              <p style="font-family:'Gilroy',sans-serif;font-size:18px;line-height:1.5;color:#453C31;margin:0 8px 32px;max-width:900px">{{ faq.a }}</p>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <footer style="box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;height:148px;padding:0 296px;background:#212415"><div style="display:flex;flex-direction:column;gap:20px;text-align:left"><span style="font-family:'Gilroy',sans-serif;font-size:20px;line-height:20px;color:#fff">Todos os direitos reservados</span><a href="https://highperformanceleiria.pt/politica-de-privacidade-lp" style="font-family:'Gilroy',sans-serif;font-size:20px;line-height:20px;color:#fff;text-decoration:underline;text-underline-offset:3px">Política de Privacidade</a></div><img src="https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-a680180c1cf7.png" alt="HP - One With Nature" style="height:109px;width:auto;display:block"><div style="display:flex;flex-direction:column;gap:20px;text-align:right"><span style="font-family:'Gilroy',sans-serif;font-size:20px;line-height:20px;color:#fff">© 2026 | HP Fitness Boutique</span><span style="font-family:'Gilroy',sans-serif;font-size:20px;line-height:20px;color:#fff">By Agência Get Digital</span></div></footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;$preview&quot;:{&quot;width&quot;:1920,&quot;height&quot;:8000}}">
+class Component extends DCLogic {
+  anim = {"k1": ["up", 0.15], "k2": ["marker", 0.55], "k3": ["up", 0.32], "k4": ["up", 0.48], "k5": ["up", 0], "k6": ["marker", 0.35], "k7": ["left", 0], "k8": ["right", 0.12], "k9": ["wipe", 0.0], "k10": ["wipe", 0.15], "k11": ["wipe", 0.3], "k12": ["up", 0], "k13": ["up", 0.0], "k14": ["up", 0.1], "k15": ["up", 0.2], "k16": ["up", 0.3], "k17": ["zoom", 0], "k18": ["up", 0], "k19": ["marker", 0.35], "k20": ["up", 0], "k21": ["left", 0.0], "k22": ["left", 0.12], "k23": ["left", 0.24], "k24": ["left", 0.36], "k25": ["marker", 0.35], "k26": ["wipeR", 0.1], "k27": ["up", 0], "k28": ["up", 0.0], "k29": ["up", 0.12], "k30": ["up", 0.24], "k31": ["up", 0], "k32": ["marker", 0.35], "k33": ["up", 0], "k34": ["left", 0], "k35": ["right", 0.12], "k36": ["up", 0], "k37": ["marker", 0.35], "k38": ["up", 0], "k39": ["up", 0.0], "k40": ["up", 0.08], "k41": ["up", 0.16], "k42": ["up", 0.24], "k43": ["up", 0.32], "k44": ["up", 0]};
+  componentDidMount() {
+    const els = document.querySelectorAll('[data-reveal]');
+    if (!('IntersectionObserver' in window)) { this.reveal(Array.from(els).map((el) => el.getAttribute('data-reveal'))); return; }
+    this.io = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (en.isIntersecting) { this.reveal([en.target.getAttribute('data-reveal')]); this.io.unobserve(en.target); }
+      });
+    }, { rootMargin: '0px 0px -10% 0px', threshold: 0.12 });
+    els.forEach((el) => this.io.observe(el));
+  }
+  componentWillUnmount() { if (this.io) this.io.disconnect(); }
+  reveal(gs) {
+    this.setState((s) => {
+      const revealed = Object.assign({}, s.revealed);
+      gs.forEach((g) => { revealed[g] = true; });
+      return { revealed };
+    });
+  }
+  state = {
+    formOpen: false,
+    revealed: {},
+    openFaq: null,
+    faqs: [
+      {q:"Qual é a diferença entre isto e as aulas de Pilates dos ginásios?", a:"Aqui é Pilates Clássico, individual ou em pequeno grupo, nos aparelhos originais. A sequência e a filosofia de Joseph Pilates, com atenção total a ti. Nos ginásios costuma ser trabalho de grupo grande e adaptado, sem esse acompanhamento próximo."},
+      {q:"Nunca fiz Pilates. Consigo começar?", a:"Sim. O método respeita a progressão: começas pelos fundamentos: respiração, ativação do centro, alinhamento e avanças a partir daí, ao teu ritmo."},
+      {q:"Individual ou pequeno grupo, qual escolho?", a:"No individual tens a instrutora só para ti. No pequeno grupo partilhas a sessão com poucas pessoas, mantendo o acompanhamento próximo. Ajudamos-te a decidir na primeira sessão."},
+      {q:"Ando com dores ou tive uma lesão. Posso fazer?", a:"Começamos por perceber o teu caso. Se fizer sentido uma avaliação mais clínica antes de avançar, temos a HPClinic no mesmo espaço. O Pilates aqui é sempre acompanhado e adaptado, nunca à pressão."},
+      {q:"Preciso de roupa ou material especial?", a:"Roupa confortável e meias. O resto é connosco."},
+      {q:"Com que frequência devo vir?", a:"Depende de ti e dos teus objetivos, definimos isso contigo na primeira sessão."}
+    ]
+  };
+  renderVals() {
+    const rv = {};
+    const openForm = (e) => { const r = e && e.currentTarget ? e.currentTarget.getBoundingClientRect() : null; const y = r ? Math.max(0, r.top + window.scrollY - (window.innerHeight > 2000 ? 300 : window.innerHeight / 2)) : window.scrollY; this.setState({ formOpen: true, formScrollY: y }); };
+    const closeForm = () => this.setState({ formOpen: false });
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const motion = (v, d, on) => {
+      if (reduce) return '';
+      const e = 'cubic-bezier(0.22,0.61,0.36,1)';
+      const t = (p, dur, ease) => p + ' ' + dur + 's ' + ease + ' ' + d + 's';
+      if (v === 'marker') return 'background-image:linear-gradient(#D7E590,#D7E590);background-repeat:no-repeat;background-position:0 0;background-size:' + (on ? '100%' : '0%') + ' 100%;transition:' + t('background-size', 1.1, e);
+      if (v === 'wipe' || v === 'wipeR') {
+        const from = v === 'wipe' ? 'inset(100% 0 0 0)' : 'inset(0 0 0 100%)';
+        return 'clip-path:' + (on ? 'inset(0 0 0 0)' : from) + ';transition:' + t('clip-path', 1.2, 'cubic-bezier(0.77,0,0.18,1)');
+      }
+      const from = { up: 'translateY(32px)', left: 'translateX(-48px)', right: 'translateX(48px)', zoom: 'translateY(16px) scale(0.94)' }[v];
+      return 'opacity:' + (on ? '1' : '0') + ';transform:' + (on ? 'none' : from) + ';transition:' + t('opacity', 0.9, 'ease') + ',' + t('transform', 1, e);
+    };
+    Object.keys(this.anim).forEach((k) => { const a = this.anim[k]; rv[k] = motion(a[0], a[1], !!this.state.revealed[k]); });
+    return {
+      formOpen: this.state.formOpen,
+      formTop: (this.state.formScrollY || 0) + 'px',
+      formH: Math.min(window.innerHeight, 900) + 'px',
+      openForm,
+      closeForm,
+      rv,
+      faqs: this.state.faqs.map((f, i) => {
+        const open = this.state.openFaq === i;
+        return {
+          q: f.q, a: f.a, num: i + 1, open,
+          rv: motion('up', i * 0.08, !!this.state.revealed['faq-' + i]),
+          sign: open ? "-" : "+",
+          answerStyle: open ? "max-height:400px;opacity:1" : "max-height:0px;opacity:0",
+          toggle: () => this.setState(s => ({ openFaq: s.openFaq === i ? null : i }))
+        };
+      })
+    };
+  }
+}
+</script>
+
+
+</template>
+<template id="hp-tpl-m">
+<x-dc>
+<helmet>
+  <style>
+    @keyframes hpKen{from{transform:scale(1.12)}to{transform:scale(1)}}
+    #hero-bg{animation:hpKen 2.8s cubic-bezier(0.22,0.61,0.36,1) both;transform-origin:50% 60%}
+    @media (prefers-reduced-motion:reduce){#hero-bg{animation:none}}
+    @font-face{font-family:'Gilroy';src:url("https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-d296600dcc79.woff2") format('woff2');font-weight:300;font-style:normal;font-display:swap}
+    @font-face{font-family:'Gilroy';src:url("https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-d9c8363d3d02.woff2") format('woff2');font-weight:400;font-style:normal;font-display:swap}
+    @font-face{font-family:'Gilroy';src:url("https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-7e9f3ba343fa.woff2") format('woff2');font-weight:500;font-style:normal;font-display:swap}
+    @font-face{font-family:'Gilroy';src:url("https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-05f1f4d8c094.woff2") format('woff2');font-weight:700;font-style:normal;font-display:swap}
+    @font-face{font-family:'Gilroy';src:url("https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-d9b8d746920b.woff2") format('woff2');font-weight:800 900;font-style:normal;font-display:swap}
+    @font-face{font-family:'Silka';src:url("https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-453e176fdc64.woff2") format('woff2');font-weight:900;font-style:normal;font-display:swap}
+    @keyframes hpplPulse{0%,100%{box-shadow:0 0 0 0 rgba(215,229,144,.55)}50%{box-shadow:0 0 0 14px rgba(215,229,144,0)}}
+    @keyframes hpplBreathe{0%,100%{transform:scale(1.05)}50%{transform:scale(1.08)}}
+    .hp-play{animation:hpplPulse 2.8s ease-in-out infinite;transition:transform .3s cubic-bezier(0.22,0.61,0.36,1)}
+    .hp-play:hover{transform:scale(1.08)}
+    .hp-compare-b{animation:hpplBreathe 4.5s ease-in-out infinite}
+    .hp-gal img{transition:transform .5s cubic-bezier(0.22,0.61,0.36,1)}
+    .hp-gal:hover img{transform:scale(1.04)}
+    .hp-testi img{transition:transform .5s cubic-bezier(0.22,0.61,0.36,1)}
+    .hp-testi:hover img{transform:scale(1.05)}
+    .hp-testi .hp-tplay{transition:transform .3s cubic-bezier(0.22,0.61,0.36,1)}
+    .hp-testi:hover .hp-tplay{transform:translate(-50%,-50%) scale(1.08)}
+    .hp-fit:hover{transform:translateY(-6px) !important;transition:transform .4s cubic-bezier(0.22,0.61,0.36,1) !important}
+    .hp-team:hover{transform:translateY(-8px) !important;transition:transform .5s cubic-bezier(0.22,0.61,0.36,1) !important}
+    @media (prefers-reduced-motion:reduce){.hp-play,.hp-compare-b{animation:none}}
+    
+    body{margin:0;background:#fff}
+    a{color:#453C31}
+    a:hover{color:#453C31;opacity:0.88}
+  </style>
+</helmet>
+<div id="top" style="position:relative;width:375px;margin:0 auto;background:#fff;font-family:'Gilroy',sans-serif;overflow:hidden">
+
+  <header style="position:relative;box-sizing:border-box;width:375px;padding:20px 37.5px;background:#212415;display:flex;align-items:center;justify-content:space-between">
+    <a href="#top" aria-label="HP Fitness Boutique, voltar ao topo" style="display:block"><img src="https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-6332757656a7.png" alt="HP Fitness Boutique" style="height:36px;width:auto;display:block"></a>
+  </header>
+
+  <section style="position:relative;width:375px;height:460px;overflow:hidden">
+    <img id="hero-bg" src="https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-f25efe9d7680.jpg" alt="Foto do estúdio, aluna no Reformer" style="display:block;width:375px;height:460px;object-fit:cover">
+    <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(33,36,21,0.88) 0%,rgba(33,36,21,0.45) 55%,transparent 85%)"></div>
+    
+    <div style="position:absolute;left:24px;right:24px;bottom:28px;display:flex;flex-direction:column;gap:14px;z-index:1">
+      <h1 data-reveal="k1" style="font-family:'Silka','Gilroy',sans-serif;font-weight:900;font-size:28px;line-height:1.2;color:#fff;margin:0;text-transform:none;{{ rv.k1 }}">Pilates num sítio onde&nbsp;<span data-reveal="k2" style="display:inline;padding:0.06em 0.18em;box-decoration-break:clone;-webkit-box-decoration-break:clone;color:#212415;{{ rv.k2 }}">o corpo respira.</span></h1>
+      <p data-reveal="k3" style="font-family:'Gilroy',sans-serif;font-size:16px;line-height:1.35;color:#fff;margin:0;{{ rv.k3 }}">Pilates Clássico individual, com alguém a corrigir cada movimento. <b>Feito à tua medida, ao teu ritmo, no 2A Studio Pilates, dentro do HP Fitness Boutique.</b></p>
+      <button data-reveal="k4" type="button" sc-camel-on-click="{{ openForm }}" style="display:flex;width:100%;align-items:center;justify-content:center;box-sizing:border-box;border:0;border-radius:999px;font-family:'Silka','Gilroy',sans-serif;font-weight:900;letter-spacing:0.211px;line-height:1;text-transform:uppercase;white-space:nowrap;text-decoration:none;cursor:pointer;background:#D7E590;color:#212415;font-size:18px;padding:18px 34px;{{ rv.k4 }}">QUERO INSCREVER-ME</button>
+    </div>
+  </section>
+
+  <sc-if value="{{ formOpen }}" hint-placeholder-val="{{ false }}">
+  <div style="position:absolute;left:0;right:0;top:{{ formTop }};height:{{ formH }};z-index:50">
+    <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(36,36,36,0.75);z-index:40"><div role="dialog" aria-modal="true" aria-label="Formulário de inscrição" style="position:relative;box-sizing:border-box;width:320px;max-width:92%;background:#fff;border-radius:10px;box-shadow:0 2px 4px rgba(0,0,0,0.35);padding:63px 71px 60px"><button type="button" sc-camel-on-click="{{ closeForm }}" aria-label="Fechar" style="position:absolute;top:16px;right:16px;width:44px;height:44px;padding:0;border:0;background:transparent;cursor:pointer;color:#212415;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" sc-camel-view-box="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"></path></svg></button>
+      <div style="display:flex;flex-direction:column;gap:18px">
+        <p style="font-family:'Gilroy',sans-serif;font-weight:500;font-size:16px;color:#212415;margin:0">Preenche abaixo os teus dados para garantires o teu lugar no serviço de pilates:</p>
+        <input type="text" placeholder="Nome" aria-label="Nome" autocomplete="name" style="box-sizing:border-box;width:100%;height:47px;padding:0 32px;border-radius:10px;border:0;outline:none;background:#F2F1F1;font-family:'Gilroy',sans-serif;font-weight:400;font-size:18px;line-height:20px;color:#212415">
+        <input type="email" placeholder="Email" aria-label="Email" autocomplete="email" style="box-sizing:border-box;width:100%;height:47px;padding:0 32px;border-radius:10px;border:0;outline:none;background:#F2F1F1;font-family:'Gilroy',sans-serif;font-weight:400;font-size:18px;line-height:20px;color:#212415">
+        <input type="tel" placeholder="Número de telemóvel" aria-label="Número de telemóvel" autocomplete="tel" style="box-sizing:border-box;width:100%;height:47px;padding:0 32px;border-radius:10px;border:0;outline:none;background:#F2F1F1;font-family:'Gilroy',sans-serif;font-weight:400;font-size:18px;line-height:20px;color:#212415">
+        <a href="Obrigado-Mobile.dc.html" style="display:flex;width:100%;align-items:center;justify-content:center;box-sizing:border-box;border:0;border-radius:999px;font-family:'Silka','Gilroy',sans-serif;font-weight:900;letter-spacing:0.211px;line-height:1;text-transform:uppercase;white-space:nowrap;text-decoration:none;cursor:pointer;background:#212415;color:#D7E590;font-size:18px;padding:18px 34px;margin-top:6px">QUERO INSCREVER-ME</a>
+      </div>
+    </div></div>
+  </div>
+  </sc-if>
+
+  <section style="width:375px;background:#fff;padding:56px 24px;box-sizing:border-box">
+    <div style="display:flex;flex-direction:column;gap:32px">
+      <div>
+        <h2 data-reveal="k5" style="font-family:'Silka','Gilroy',sans-serif;font-weight:900;font-size:23px;line-height:1.25;color:#212415;margin:0 0 14px;text-transform:none;{{ rv.k5 }}">O que é o Pilates Clássico?</h2>
+        <p style="font-family:'Gilroy',sans-serif;font-size:16px;line-height:1.4;color:#453C31;margin:0 0 10px">Movimento lento, preciso e controlado, em aparelhos que te apoiam enquanto te desafia.&nbsp;<b>É isto o Pilates Clássico.</b></p>
+        <p style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:18px;color:#212415;margin:0">A diferença <span data-reveal="k6" style="display:inline;padding:0.06em 0.18em;box-decoration-break:clone;-webkit-box-decoration-break:clone;color:#212415;{{ rv.k6 }}">sente-se logo.</span></p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <div data-reveal="k7" style="background:#fff;border:1px solid rgba(33,36,21,0.12);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:12px;{{ rv.k7 }}">
+          <h3 style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:16px;color:#212415;margin:0">A aula de Pilates do ginásio</h3>
+          <div style="display:flex;align-items:center;gap:10px"><svg width="14" height="14" sc-camel-view-box="0 0 24 24" fill="none" stroke="#AB9579" stroke-width="2.4"><path d="M6 6l12 12M18 6L6 18"></path></svg><p style="font-family:'Gilroy',sans-serif;font-size:16px;color:#453C31;margin:0">Uma sala cheia</p></div>
+          <div style="display:flex;align-items:center;gap:10px"><svg width="14" height="14" sc-camel-view-box="0 0 24 24" fill="none" stroke="#AB9579" stroke-width="2.4"><path d="M6 6l12 12M18 6L6 18"></path></svg><p style="font-family:'Gilroy',sans-serif;font-size:16px;color:#453C31;margin:0">Todos fazem o mesmo</p></div>
+          <div style="display:flex;align-items:center;gap:10px"><svg width="14" height="14" sc-camel-view-box="0 0 24 24" fill="none" stroke="#AB9579" stroke-width="2.4"><path d="M6 6l12 12M18 6L6 18"></path></svg><p style="font-family:'Gilroy',sans-serif;font-size:16px;color:#453C31;margin:0">A correr, a suar</p></div>
+        </div>
+        <div data-reveal="k8" class="hp-compare-b" style="background:#D7E590;border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:14px;box-shadow:0 32px 56px rgba(33,36,21,0.24);{{ rv.k8 }}">
+          <h3 style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:17px;color:#212415;margin:0">O teu Pilates aqui</h3>
+          <div style="display:flex;align-items:center;gap:10px"><svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="#212415" stroke-width="2.6"><path d="M4 12l5 5L20 6"></path></svg><p style="font-family:'Gilroy',sans-serif;font-weight:500;font-size:16px;color:#212415;margin:0">Só tu e a instrutora</p></div>
+          <div style="display:flex;align-items:center;gap:10px"><svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="#212415" stroke-width="2.6"><path d="M4 12l5 5L20 6"></path></svg><p style="font-family:'Gilroy',sans-serif;font-weight:500;font-size:16px;color:#212415;margin:0">Cada movimento é teu</p></div>
+          <div style="display:flex;align-items:center;gap:10px"><svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="#212415" stroke-width="2.6"><path d="M4 12l5 5L20 6"></path></svg><p style="font-family:'Gilroy',sans-serif;font-weight:500;font-size:16px;color:#212415;margin:0">Devagar, com controlo</p></div>
+        </div>
+      </div>
+      <p style="font-family:'Gilroy',sans-serif;font-size:16px;line-height:1.4;color:#453C31;margin:0"><b style="color:#212415">O Reformer desliza sobre molas: apoiam-te quando precisas, resistem quando estás pronto.</b>&nbsp;Suave nas articulações e o corpo trabalha à mesma.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:12px;padding-top:24px">
+      <div data-reveal="k9" class="hp-gal" style="border-radius:14px;overflow:hidden;transition:transform .5s cubic-bezier(0.22,0.61,0.36,1);{{ rv.k9 }}"><img id="gallery-1" src="https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-70094a51bdc3.webp" alt="Foto do estúdio" style="display:block;width:100%;height:240px;object-fit:cover;object-position:52.2% 67.0%"></div>
+      <div data-reveal="k10" class="hp-gal" style="border-radius:14px;overflow:hidden;transition:transform .5s cubic-bezier(0.22,0.61,0.36,1);{{ rv.k10 }}"><img id="gallery-2" src="https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-3248c495c863.webp" alt="Foto do estúdio" style="display:block;width:100%;height:240px;object-fit:cover;object-position:50.0% 47.4%"></div>
+      <div data-reveal="k11" class="hp-gal" style="border-radius:14px;overflow:hidden;transition:transform .5s cubic-bezier(0.22,0.61,0.36,1);{{ rv.k11 }}"><img id="gallery-3" src="https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-17b70f2e5d0c.webp" alt="Foto do estúdio" style="display:block;width:100%;height:240px;object-fit:cover;object-position:50.0% 2.1%"></div>
+    </div>
+    <div style="margin-top:40px">
+      <h2 data-reveal="k12" style="font-family:'Silka','Gilroy',sans-serif;font-weight:900;font-size:20px;line-height:1.25;color:#212415;margin:0 0 24px;text-transform:none;{{ rv.k12 }}">O que sentes em cada sessão</h2>
+      <div style="display:flex;flex-direction:column;gap:20px">
+        <div data-reveal="k13" style="display:flex;gap:14px;align-items:flex-start;{{ rv.k13 }}">
+          <div style="flex-shrink:0;width:40px;height:40px;border-radius:50%;background:#D7E590;display:flex;align-items:center;justify-content:center"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#212415" stroke-width="1.8"><circle cx="12" cy="12" r="8"></circle><circle cx="12" cy="12" r="2.5" fill="#212415"></circle></svg></div>
+          <p style="font-family:'Gilroy',sans-serif;font-size:16px;line-height:1.4;color:#453C31;margin:0"><b style="color:#212415">Do centro:</b> tudo começa no abdómen e na lombar, o teu motor.</p>
+        </div>
+        <div data-reveal="k14" style="display:flex;gap:14px;align-items:flex-start;{{ rv.k14 }}">
+          <div style="flex-shrink:0;width:40px;height:40px;border-radius:50%;background:#D7E590;display:flex;align-items:center;justify-content:center"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#212415" stroke-width="1.8"><path d="M4 12h10a3 3 0 1 0-2-5"></path><path d="M4 17h13a3 3 0 1 0-2-5"></path></svg></div>
+          <p style="font-family:'Gilroy',sans-serif;font-size:16px;line-height:1.4;color:#453C31;margin:0"><b style="color:#212415">Com controlo:</b> nada ao acaso, cada gesto é intencional.</p>
+        </div>
+        <div data-reveal="k15" style="display:flex;gap:14px;align-items:flex-start;{{ rv.k15 }}">
+          <div style="flex-shrink:0;width:40px;height:40px;border-radius:50%;background:#D7E590;display:flex;align-items:center;justify-content:center"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#212415" stroke-width="1.8"><path d="M3 12c1.5-4 3-4 4.5 0s3 4 4.5 0 3-4 4.5 0 3 4 4.5 0"></path></svg></div>
+          <p style="font-family:'Gilroy',sans-serif;font-size:16px;line-height:1.4;color:#453C31;margin:0"><b style="color:#212415">Ao ritmo da respiração:</b> respiras para ativar e conduzir o movimento.</p>
+        </div>
+        <div data-reveal="k16" style="display:flex;gap:14px;align-items:flex-start;{{ rv.k16 }}">
+          <div style="flex-shrink:0;width:40px;height:40px;border-radius:50%;background:#D7E590;display:flex;align-items:center;justify-content:center"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#212415" stroke-width="1.8"><path d="M12 2v6M12 16v6M2 12h6M16 12h6"></path></svg></div>
+          <p style="font-family:'Gilroy',sans-serif;font-size:16px;line-height:1.4;color:#453C31;margin:0"><b style="color:#212415">Com precisão:</b> qualidade acima de quantidade, sempre.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="width:375px;padding:0 24px 56px;box-sizing:border-box">
+    <div data-reveal="k17" style="background:#D7E590;border-radius:20px;padding:40px 28px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:20px;{{ rv.k17 }}">
+      <h2 data-reveal="k18" style="font-family:'Silka','Gilroy',sans-serif;font-weight:900;font-size:19px;line-height:1.3;color:#212415;margin:0;text-transform:none;{{ rv.k18 }}">Há uma forma diferente de te mexeres. Devagar, com controlo e <span data-reveal="k19" style="display:inline;padding:0.06em 0.18em;box-decoration-break:clone;-webkit-box-decoration-break:clone;color:#212415;{{ rv.k19 }}">só tua.</span></h2>
+      <button type="button" sc-camel-on-click="{{ openForm }}" style="display:flex;width:100%;align-items:center;justify-content:center;box-sizing:border-box;border:0;border-radius:999px;font-family:'Silka','Gilroy',sans-serif;font-weight:900;letter-spacing:0.211px;line-height:1;text-transform:uppercase;white-space:nowrap;text-decoration:none;cursor:pointer;background:#212415;color:#D7E590;font-size:18px;padding:18px 34px">QUERO INSCREVER-ME</button>
+    </div>
+  </section>
+
+  <section style="width:375px;background:rgba(215,229,144,0.14);padding:56px 24px;box-sizing:border-box">
+    <div style="display:flex;flex-direction:column;gap:28px">
+      <h2 data-reveal="k20" style="font-family:'Silka','Gilroy',sans-serif;font-weight:900;font-size:22px;line-height:1.25;color:#212415;margin:0;text-transform:none;{{ rv.k20 }}">Como funciona AQUI</h2>
+      <img data-reveal="k21" id="como-funciona-photo" src="https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-ff03a74dd6b7.webp" alt="Foto: instrutora a corrigir um movimento" style="display:block;width:100%;height:220px;border-radius:14px;object-fit:cover;object-position:50.0% 68.4%;{{ rv.k21 }}">
+      <div data-reveal="k22" style="display:flex;gap:14px;{{ rv.k22 }}"><span style="flex-shrink:0;width:32px;height:32px;border-radius:50%;background:#D7E590;color:#212415;font-family:'Gilroy',sans-serif;font-weight:800;font-size:16px;display:flex;align-items:center;justify-content:center">1</span><div><h3 style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:16px;color:#212415;margin:0 0 6px">Marcas a tua visita</h3><p style="font-family:'Gilroy',sans-serif;font-size:16px;color:#453C31;margin:0">Conheces o espaço e as máquinas e falas com a nossa equipa sobre o que procuras.</p></div></div>
+      <div data-reveal="k23" style="display:flex;gap:14px;{{ rv.k23 }}"><span style="flex-shrink:0;width:32px;height:32px;border-radius:50%;background:#D7E590;color:#212415;font-family:'Gilroy',sans-serif;font-weight:800;font-size:16px;display:flex;align-items:center;justify-content:center">2</span><div><h3 style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:16px;color:#212415;margin:0 0 6px">Inscreves-te no plano individual</h3><p style="font-family:'Gilroy',sans-serif;font-size:16px;color:#453C31;margin:0">Escolhes a frequência que faz sentido para ti.</p></div></div>
+      <div data-reveal="k24" style="display:flex;gap:14px;{{ rv.k24 }}"><span style="flex-shrink:0;width:32px;height:32px;border-radius:50%;background:#D7E590;color:#212415;font-family:'Gilroy',sans-serif;font-weight:800;font-size:16px;display:flex;align-items:center;justify-content:center">3</span><div><h3 style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:16px;color:#212415;margin:0 0 6px">Começas pelos fundamentos</h3><p style="font-family:'Gilroy',sans-serif;font-size:16px;color:#453C31;margin:0">No método clássico respeita-se a progressão: base primeiro, respiração, ativação do centro, alinhamento e a partir daí avanças.</p></div></div>
+      <div data-reveal="k25" style="display:flex;gap:14px;{{ rv.k25 }}"><span style="flex-shrink:0;width:32px;height:32px;border-radius:50%;background:#D7E590;color:#212415;font-family:'Gilroy',sans-serif;font-weight:800;font-size:16px;display:flex;align-items:center;justify-content:center">4</span><div><h3 style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:16px;color:#212415;margin:0 0 6px">Progrides ao teu ritmo</h3><p style="font-family:'Gilroy',sans-serif;font-size:16px;color:#453C31;margin:0">Sessões sempre individuais, com alguém a corrigir cada movimento. Sem te comparares com ninguém.</p></div></div>
+      <p style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:18px;color:#212415;margin:0">Aqui não és mais um cartão à entrada.<br><span data-reveal="k26" style="display:inline;padding:0.06em 0.18em;box-decoration-break:clone;-webkit-box-decoration-break:clone;color:#212415;{{ rv.k26 }}">Sabemos o teu nome</span> e sabemos como o teu corpo está a evoluir.</p>
+      <button type="button" sc-camel-on-click="{{ openForm }}" style="display:flex;width:100%;align-items:center;justify-content:center;box-sizing:border-box;border:0;border-radius:999px;font-family:'Silka','Gilroy',sans-serif;font-weight:900;letter-spacing:0.211px;line-height:1;text-transform:uppercase;white-space:nowrap;text-decoration:none;cursor:pointer;background:#212415;color:#D7E590;font-size:18px;padding:18px 34px">QUERO INSCREVER-ME</button>
+    </div>
+  </section>
+
+  <section style="width:375px;background:#fff;padding:56px 24px;box-sizing:border-box">
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <h2 data-reveal="k27" style="font-family:'Silka','Gilroy',sans-serif;font-weight:900;font-size:20px;line-height:1.25;color:#212415;margin:0;text-transform:none;{{ rv.k27 }}">Movimento a movimento, história a história</h2>
+      <div style="display:flex;flex-direction:column;gap:16px">
+      <div id="testi-track" style="display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:24px;margin:0 -24px;padding:0 24px 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch">
+        <div data-reveal="k28" class="hp-testi" style="position:relative;flex:0 0 287px;scroll-snap-align:start;aspect-ratio:9 / 16;border-radius:14px;overflow:hidden;background:#212415;{{ rv.k28 }}"><img src="https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-0fb55ebbe98f.webp" alt="Testemunho em vídeo de João, aluno de Pilates Clássico" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"><div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(33,36,21,0.85) 0%,rgba(33,36,21,0.25) 40%,rgba(33,36,21,0) 60%)"></div><button type="button" class="hp-tplay" aria-label="Ver o testemunho de João" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:56px;height:56px;border:0;border-radius:50%;background:#D7E590;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center"><span aria-hidden="true" style="width:0;height:0;border-style:solid;border-width:9px 0 9px 14px;border-color:transparent transparent transparent #212415;margin-left:3px"></span></button><div style="position:absolute;left:20px;right:20px;bottom:20px;display:flex;flex-direction:column;gap:3px"><span style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:16px;color:#fff">João</span><span style="font-family:'Gilroy',sans-serif;font-weight:500;font-size:16px;color:#D7E590">Aluno de Pilates Clássico</span></div></div>
+        <div data-reveal="k29" class="hp-testi" style="position:relative;flex:0 0 287px;scroll-snap-align:start;aspect-ratio:9 / 16;border-radius:14px;overflow:hidden;background:#212415;{{ rv.k29 }}"><img src="https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-3a27a2ef0860.webp" alt="Testemunho em vídeo de Pedro, aluno de Pilates Clássico" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"><div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(33,36,21,0.85) 0%,rgba(33,36,21,0.25) 40%,rgba(33,36,21,0) 60%)"></div><button type="button" class="hp-tplay" aria-label="Ver o testemunho de Pedro" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:56px;height:56px;border:0;border-radius:50%;background:#D7E590;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center"><span aria-hidden="true" style="width:0;height:0;border-style:solid;border-width:9px 0 9px 14px;border-color:transparent transparent transparent #212415;margin-left:3px"></span></button><div style="position:absolute;left:20px;right:20px;bottom:20px;display:flex;flex-direction:column;gap:3px"><span style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:16px;color:#fff">Pedro</span><span style="font-family:'Gilroy',sans-serif;font-weight:500;font-size:16px;color:#D7E590">Aluno de Pilates Clássico</span></div></div>
+        <div data-reveal="k30" class="hp-testi" style="position:relative;flex:0 0 287px;scroll-snap-align:start;aspect-ratio:9 / 16;border-radius:14px;overflow:hidden;background:#212415;{{ rv.k30 }}"><img src="https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-acd774539b9c.webp" alt="Testemunho em vídeo de Susana, aluna de Pilates Clássico" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"><div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(33,36,21,0.85) 0%,rgba(33,36,21,0.25) 40%,rgba(33,36,21,0) 60%)"></div><button type="button" class="hp-tplay" aria-label="Ver o testemunho de Susana" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:56px;height:56px;border:0;border-radius:50%;background:#D7E590;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center"><span aria-hidden="true" style="width:0;height:0;border-style:solid;border-width:9px 0 9px 14px;border-color:transparent transparent transparent #212415;margin-left:3px"></span></button><div style="position:absolute;left:20px;right:20px;bottom:20px;display:flex;flex-direction:column;gap:3px"><span style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:16px;color:#fff">Susana</span><span style="font-family:'Gilroy',sans-serif;font-weight:500;font-size:16px;color:#D7E590">Aluna de Pilates Clássico</span></div></div>
+      </div>
+      <div style="display:flex;justify-content:flex-end;gap:10px">
+        <button type="button" sc-camel-on-click="{{ testiPrev }}" aria-label="Testemunho anterior" style="width:44px;height:44px;border-radius:50%;border:1.5px solid #212415;background:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0"><svg aria-hidden="true" width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="#212415" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"></path></svg></button>
+        <button type="button" sc-camel-on-click="{{ testiNext }}" aria-label="Testemunho seguinte" style="width:44px;height:44px;border-radius:50%;border:0;background:#212415;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0"><svg aria-hidden="true" width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="#D7E590" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></button>
+      </div>
+      </div>
+
+      <h3 data-reveal="k31" style="font-family:'Silka','Gilroy',sans-serif;font-weight:900;font-size:19px;line-height:1.3;color:#212415;margin:0;text-transform:none;{{ rv.k31 }}">Aqui não se treina à pressa. Cada movimento é <span data-reveal="k32" style="display:inline;padding:0.06em 0.18em;box-decoration-break:clone;-webkit-box-decoration-break:clone;color:#212415;{{ rv.k32 }}">lento, preciso e pensado.</span></h3>
+      <button type="button" sc-camel-on-click="{{ openForm }}" style="display:flex;width:100%;align-items:center;justify-content:center;box-sizing:border-box;border:0;border-radius:999px;font-family:'Silka','Gilroy',sans-serif;font-weight:900;letter-spacing:0.211px;line-height:1;text-transform:uppercase;white-space:nowrap;text-decoration:none;cursor:pointer;background:#212415;color:#D7E590;font-size:18px;padding:18px 34px">QUERO INSCREVER-ME</button>
+    </div>
+  </section>
+
+  <section style="width:375px;background:#fff;padding:56px 24px;box-sizing:border-box">
+    <div style="display:flex;flex-direction:column;gap:24px">
+      <h2 data-reveal="k33" style="font-family:'Silka','Gilroy',sans-serif;font-weight:900;font-size:20px;line-height:1.25;color:#212415;margin:0;text-transform:none;{{ rv.k33 }}">Para quem é / para quem não é</h2>
+      <div data-reveal="k34" class="hp-fit" style="background:#D7E590;border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:14px;transition:transform .4s cubic-bezier(0.22,0.61,0.36,1);{{ rv.k34 }}">
+        <h3 style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:16px;color:#212415;margin:0">É para ti se:</h3>
+        <div style="display:flex;gap:10px;align-items:flex-start"><svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="#212415" stroke-width="2.4" style="flex-shrink:0;margin-top:2px"><path d="M4 12l5 5L20 6"></path></svg><p style="font-family:'Gilroy',sans-serif;font-size:16px;color:#212415;margin:0">Queres o método clássico a sério, não uma aula genérica.</p></div>
+        <div style="display:flex;gap:10px;align-items:flex-start"><svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="#212415" stroke-width="2.4" style="flex-shrink:0;margin-top:2px"><path d="M4 12l5 5L20 6"></path></svg><p style="font-family:'Gilroy',sans-serif;font-size:16px;color:#212415;margin:0">Queres atenção individual: alguém a olhar só por ti.</p></div>
+        <div style="display:flex;gap:10px;align-items:flex-start"><svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="#212415" stroke-width="2.4" style="flex-shrink:0;margin-top:2px"><path d="M4 12l5 5L20 6"></path></svg><p style="font-family:'Gilroy',sans-serif;font-size:16px;color:#212415;margin:0">Queres movimento controlado, preciso e de baixo impacto.</p></div>
+        <div style="display:flex;gap:10px;align-items:flex-start"><svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="#212415" stroke-width="2.4" style="flex-shrink:0;margin-top:2px"><path d="M4 12l5 5L20 6"></path></svg><p style="font-family:'Gilroy',sans-serif;font-size:16px;color:#212415;margin:0">Queres trabalhar postura, centro e mobilidade com acompanhamento.</p></div>
+        <div style="display:flex;gap:10px;align-items:flex-start"><svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="#212415" stroke-width="2.4" style="flex-shrink:0;margin-top:2px"><path d="M4 12l5 5L20 6"></path></svg><p style="font-family:'Gilroy',sans-serif;font-size:16px;color:#212415;margin:0">Nunca fizeste e queres começar pelos fundamentos, bem feito.</p></div>
+      </div>
+      <div data-reveal="k35" class="hp-fit" style="background:#fff;border:1.5px solid #212415;border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:14px;transition:transform .4s cubic-bezier(0.22,0.61,0.36,1);{{ rv.k35 }}">
+        <h3 style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:16px;color:#212415;margin:0">Não é para ti se:</h3>
+        <div style="display:flex;gap:10px;align-items:flex-start"><svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="#212415" stroke-width="2.4" style="flex-shrink:0;margin-top:2px"><path d="M6 6l12 12M18 6L6 18"></path></svg><p style="font-family:'Gilroy',sans-serif;font-size:16px;color:#212415;margin:0">Procuras treino de alta intensidade e muito suor.</p></div>
+        <div style="display:flex;gap:10px;align-items:flex-start"><svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="#212415" stroke-width="2.4" style="flex-shrink:0;margin-top:2px"><path d="M6 6l12 12M18 6L6 18"></path></svg><p style="font-family:'Gilroy',sans-serif;font-size:16px;color:#212415;margin:0">Queres uma aula de grupo grande e dinâmica.</p></div>
+        <div style="display:flex;gap:10px;align-items:flex-start"><svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="#212415" stroke-width="2.4" style="flex-shrink:0;margin-top:2px"><path d="M6 6l12 12M18 6L6 18"></path></svg><p style="font-family:'Gilroy',sans-serif;font-size:16px;color:#212415;margin:0">Procuras o preço mais baixo da cidade.</p></div>
+      </div>
+      <h3 data-reveal="k36" style="font-family:'Silka','Gilroy',sans-serif;font-weight:900;font-size:19px;line-height:1.3;color:#212415;margin:0;text-transform:none;{{ rv.k36 }}">Uma máquina, uma instrutora, <span data-reveal="k37" style="display:inline;padding:0.06em 0.18em;box-decoration-break:clone;-webkit-box-decoration-break:clone;color:#212415;{{ rv.k37 }}">uma hora só tua.</span></h3>
+      <button type="button" sc-camel-on-click="{{ openForm }}" style="display:flex;width:100%;align-items:center;justify-content:center;box-sizing:border-box;border:0;border-radius:999px;font-family:'Silka','Gilroy',sans-serif;font-weight:900;letter-spacing:0.211px;line-height:1;text-transform:uppercase;white-space:nowrap;text-decoration:none;cursor:pointer;background:#212415;color:#D7E590;font-size:18px;padding:18px 34px">QUERO INSCREVER-ME</button>
+    </div>
+  </section>
+
+  <section style="width:375px;background:#D7E590;padding:56px 0 56px">
+    <div style="box-sizing:border-box;padding:0 24px;display:flex;flex-direction:column;gap:24px">
+      <div>
+        <h2 data-reveal="k38" style="font-family:'Silka','Gilroy',sans-serif;font-weight:900;font-size:22px;line-height:1.25;color:#212415;margin:0 0 14px;text-transform:none;{{ rv.k38 }}">Quem te acompanha</h2>
+        <p style="font-family:'Gilroy',sans-serif;font-size:16px;line-height:1.4;color:#212415;margin:0 0 10px">O Pilates no 2A Pilates Studio nasceu de um projeto de duas professoras apaixonadas pelo método clássico. Hoje vive dentro do nosso espaço "One With Nature", ao lado do treino, da recuperação, da clínica e da nutrição.</p>
+        <p style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:16px;color:#212415;margin:0">Aqui não treinas com "a equipa". Treinas com a Alexandra, a Ângela, a Joana, o Tiago e a Bruna. Sempre a mesma pessoa, a conhecer o teu corpo sessão após sessão.</p>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:28px 24px 0">
+      <div data-reveal="k39" class="hp-team" style="width:100%;border-radius:14px;overflow:hidden;background:#fff;transition:transform .5s cubic-bezier(0.22,0.61,0.36,1);{{ rv.k39 }}">
+        <img id="team-alexandra" src="https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-07b0a94bac1a.webp" alt="Alexandra Craveiro, professora de Pilates Clássico" style="width:100%;height:180px;border-radius:16px;object-fit:cover;object-position:50% 20%;display:block">
+        <div style="padding:16px"><h3 style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:16px;color:#212415;margin:0 0 3px">Alexandra Craveiro</h3><p style="font-family:'Gilroy',sans-serif;font-weight:500;font-size:16px;color:#453C31;margin:0 0 6px">Professora de Pilates Clássico</p><p style="font-family:'Gilroy',sans-serif;font-size:16px;color:#212415;margin:0">Leva o método original a cada sessão.</p></div>
+      </div>
+      <div data-reveal="k40" class="hp-team" style="width:100%;border-radius:14px;overflow:hidden;background:#fff;transition:transform .5s cubic-bezier(0.22,0.61,0.36,1);{{ rv.k40 }}">
+        <img id="team-angela" src="https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-3ef274edf1ee.webp" alt="Ângela Dias, professora de Pilates Clássico" style="width:100%;height:180px;border-radius:16px;object-fit:cover;object-position:50% 20%;display:block">
+        <div style="padding:16px"><h3 style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:16px;color:#212415;margin:0 0 3px">Ângela Dias</h3><p style="font-family:'Gilroy',sans-serif;font-weight:500;font-size:16px;color:#453C31;margin:0 0 6px">Professora de Pilates Clássico</p><p style="font-family:'Gilroy',sans-serif;font-size:16px;color:#212415;margin:0">Acompanha-te de perto, do primeiro exercício.</p></div>
+      </div>
+      <div data-reveal="k41" class="hp-team" style="width:100%;border-radius:14px;overflow:hidden;background:#fff;transition:transform .5s cubic-bezier(0.22,0.61,0.36,1);{{ rv.k41 }}">
+        <img id="team-joana" src="https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-2d9e392c0fd5.webp" alt="Joana Fonseca, professora de Pilates Clássico" style="width:100%;height:180px;border-radius:16px;object-fit:cover;object-position:50% 20%;display:block">
+        <div style="padding:16px"><h3 style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:16px;color:#212415;margin:0 0 3px">Joana Fonseca</h3><p style="font-family:'Gilroy',sans-serif;font-weight:500;font-size:16px;color:#453C31;margin:0 0 6px">Professora de Pilates Clássico</p><p style="font-family:'Gilroy',sans-serif;font-size:16px;color:#212415;margin:0">Mais de dez anos a guiar cada movimento.</p></div>
+      </div>
+      <div data-reveal="k42" class="hp-team" style="width:100%;border-radius:14px;overflow:hidden;background:#fff;transition:transform .5s cubic-bezier(0.22,0.61,0.36,1);{{ rv.k42 }}">
+        <img id="team-tiago" src="https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-321369060654.webp" alt="Tiago Loureiro, professor de Pilates Clássico" style="width:100%;height:180px;border-radius:16px;object-fit:cover;object-position:50% 20%;display:block">
+        <div style="padding:16px"><h3 style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:16px;color:#212415;margin:0 0 3px">Tiago Loureiro</h3><p style="font-family:'Gilroy',sans-serif;font-weight:500;font-size:16px;color:#453C31;margin:0 0 6px">Professor de Pilates Clássico</p><p style="font-family:'Gilroy',sans-serif;font-size:16px;color:#212415;margin:0">Mais de dez anos de prática.</p></div>
+      </div>
+      <div data-reveal="k43" class="hp-team" style="width:100%;border-radius:14px;overflow:hidden;background:#fff;transition:transform .5s cubic-bezier(0.22,0.61,0.36,1);{{ rv.k43 }}">
+        <img id="team-bruna" src="https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-e3bbc759d6f0.webp" alt="Bruna Santos, professora de Pilates Clássico" style="width:100%;height:180px;border-radius:16px;object-fit:cover;object-position:50% 20%;display:block">
+        <div style="padding:16px"><h3 style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:16px;color:#212415;margin:0 0 3px">Bruna Santos</h3><p style="font-family:'Gilroy',sans-serif;font-weight:500;font-size:16px;color:#453C31;margin:0 0 6px">Professora de Pilates Clássico</p><p style="font-family:'Gilroy',sans-serif;font-size:16px;color:#212415;margin:0">Cinco anos a acompanhar quem começa.</p></div>
+      </div>
+    </div>
+    <div style="padding:32px 24px 0;box-sizing:border-box;display:flex;flex-direction:column;gap:16px">
+      <p style="font-family:'Gilroy',sans-serif;font-weight:800;font-size:19px;color:#212415;margin:0">Marca a tua visita e vem conhecê-las.</p>
+      <button type="button" sc-camel-on-click="{{ openForm }}" style="display:flex;width:100%;align-items:center;justify-content:center;box-sizing:border-box;border:0;border-radius:999px;font-family:'Silka','Gilroy',sans-serif;font-weight:900;letter-spacing:0.211px;line-height:1;text-transform:uppercase;white-space:nowrap;text-decoration:none;cursor:pointer;background:#212415;color:#D7E590;font-size:18px;padding:18px 34px">QUERO INSCREVER-ME</button>
+    </div>
+  </section>
+
+  <section style="width:375px;background:#fff;padding:56px 24px;box-sizing:border-box">
+    <div style="display:flex;flex-direction:column;gap:24px">
+      <h2 data-reveal="k44" style="font-family:'Silka','Gilroy',sans-serif;font-weight:900;font-size:22px;line-height:1.25;color:#212415;margin:0;text-transform:none;{{ rv.k44 }}">Perguntas frequentes</h2>
+      <div style="display:flex;flex-direction:column;gap:1px">
+        <sc-for list="{{ faqs }}" as="faq" hint-placeholder-count="7">
+          <div data-reveal="faq-{{ $index }}" style="border-bottom:1px solid rgba(33,36,21,0.12);{{ faq.rv }}">
+            <h3 style="margin:0">
+              <button type="button" sc-camel-on-click="{{ faq.toggle }}" aria-expanded="{{ faq.open }}" style="width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:20px 0;min-height:64px;background:none;border:0;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent;font:inherit">
+                <span style="display:flex;align-items:baseline;gap:10px;font-family:'Gilroy',sans-serif;font-weight:800;font-size:16px;line-height:1.3;color:#212415"><span style="font-family:'Silka','Gilroy',sans-serif;font-size:22px;color:#AB9579">{{ faq.num }}</span>{{ faq.q }}</span>
+                <span aria-hidden="true" style="width:36px;height:36px;border-radius:50%;background:#D7E590;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-family:'Gilroy',sans-serif;font-weight:700;font-size:20px;color:#212415">{{ faq.sign }}</span>
+              </button>
+            </h3>
+            <div style="overflow:hidden;transition:max-height .45s cubic-bezier(0.22,0.61,0.36,1),opacity .35s ease;{{ faq.answerStyle }}">
+              <p style="font-family:'Gilroy',sans-serif;font-size:16px;line-height:1.4;color:#453C31;margin:0 0 20px">{{ faq.a }}</p>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <footer style="box-sizing:border-box;width:375px;padding:40px 37.5px 128px;background:#212415;border-radius:24px 24px 0 0;display:grid;grid-template-columns:minmax(0,1fr);gap:18px;justify-items:center;text-align:center">
+    <img src="https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/pilates/asset-a680180c1cf7.png" alt="HP - One With Nature" style="height:72px;width:auto;display:block">
+    <span style="font-family:'Gilroy',sans-serif;font-weight:300;font-size:16px;color:#fff">Todos os direitos reservados</span>
+    <a href="https://highperformanceleiria.pt/politica-de-privacidade-lp" style="font-family:'Gilroy',sans-serif;font-weight:300;font-size:16px;color:#fff;text-decoration:underline;text-underline-offset:3px;padding:6px 0">Política de Privacidade</a>
+    <span style="font-family:'Gilroy',sans-serif;font-weight:300;font-size:16px;color:#fff">© 2026 | HP Fitness Boutique</span>
+    <span style="font-family:'Gilroy',sans-serif;font-weight:300;font-size:16px;color:#fff">By Agência Get Digital</span>
+  </footer>
+  <sc-if value="{{ stickyVisible }}" hint-placeholder-val="{{ true }}">
+    <div style="position:fixed;left:0;right:0;bottom:0;z-index:40;box-sizing:border-box;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(33,36,21,0.96);box-shadow:0 -6px 20px rgba(0,0,0,.18)">
+      <button type="button" sc-camel-on-click="{{ openForm }}" style="display:flex;width:100%;align-items:center;justify-content:center;box-sizing:border-box;border:0;border-radius:999px;font-family:'Silka','Gilroy',sans-serif;font-weight:900;letter-spacing:0.211px;line-height:1;text-transform:uppercase;white-space:nowrap;text-decoration:none;cursor:pointer;background:#D7E590;color:#212415;font-size:18px;padding:18px 34px">QUERO INSCREVER-ME</button>
+    </div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;$preview&quot;:{&quot;width&quot;:375,&quot;height&quot;:8000}}">
+class Component extends DCLogic {
+  anim = {"k1": ["up", 0.15], "k2": ["marker", 0.55], "k3": ["up", 0.32], "k4": ["up", 0.48], "k5": ["up", 0], "k6": ["marker", 0.35], "k7": ["left", 0], "k8": ["right", 0.12], "k9": ["wipe", 0.0], "k10": ["wipe", 0.15], "k11": ["wipe", 0.3], "k12": ["up", 0], "k13": ["up", 0.0], "k14": ["up", 0.1], "k15": ["up", 0.2], "k16": ["up", 0.3], "k17": ["zoom", 0], "k18": ["up", 0], "k19": ["marker", 0.35], "k20": ["up", 0], "k21": ["wipeR", 0.1], "k22": ["left", 0.0], "k23": ["left", 0.12], "k24": ["left", 0.24], "k25": ["left", 0.36], "k26": ["marker", 0.35], "k27": ["up", 0], "k28": ["up", 0.0], "k29": ["up", 0.12], "k30": ["up", 0.24], "k31": ["up", 0], "k32": ["marker", 0.35], "k33": ["up", 0], "k34": ["left", 0], "k35": ["right", 0.12], "k36": ["up", 0], "k37": ["marker", 0.35], "k38": ["up", 0], "k39": ["up", 0.0], "k40": ["up", 0.08], "k41": ["up", 0.16], "k42": ["up", 0.24], "k43": ["up", 0.32], "k44": ["up", 0]};
+  componentDidMount() {
+    const els = document.querySelectorAll('[data-reveal]');
+    if (!('IntersectionObserver' in window)) { this.reveal(Array.from(els).map((el) => el.getAttribute('data-reveal'))); return; }
+    this.io = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (en.isIntersecting) { this.reveal([en.target.getAttribute('data-reveal')]); this.io.unobserve(en.target); }
+      });
+    }, { rootMargin: '0px 0px -10% 0px', threshold: 0.12 });
+    els.forEach((el) => this.io.observe(el));
+  }
+  componentWillUnmount() { if (this.io) this.io.disconnect(); }
+  reveal(gs) {
+    this.setState((s) => {
+      const revealed = Object.assign({}, s.revealed);
+      gs.forEach((g) => { revealed[g] = true; });
+      return { revealed };
+    });
+  }
+  state = {
+    formOpen: false,
+    revealed: {},
+    openFaq: null,
+    faqs: [
+      {q:"Qual é a diferença entre isto e as aulas de Pilates dos ginásios?", a:"Aqui é Pilates Clássico, individual ou em pequeno grupo, nos aparelhos originais. A sequência e a filosofia de Joseph Pilates, com atenção total a ti. Nos ginásios costuma ser trabalho de grupo grande e adaptado, sem esse acompanhamento próximo."},
+      {q:"Nunca fiz Pilates. Consigo começar?", a:"Sim. O método respeita a progressão: começas pelos fundamentos: respiração, ativação do centro, alinhamento e avanças a partir daí, ao teu ritmo."},
+      {q:"Individual ou pequeno grupo, qual escolho?", a:"No individual tens a instrutora só para ti. No pequeno grupo partilhas a sessão com poucas pessoas, mantendo o acompanhamento próximo. Ajudamos-te a decidir na primeira sessão."},
+      {q:"Ando com dores ou tive uma lesão. Posso fazer?", a:"Começamos por perceber o teu caso. Se fizer sentido uma avaliação mais clínica antes de avançar, temos a HPClinic no mesmo espaço. O Pilates aqui é sempre acompanhado e adaptado, nunca à pressão."},
+      {q:"Preciso de roupa ou material especial?", a:"Roupa confortável e meias. O resto é connosco."},
+      {q:"Com que frequência devo vir?", a:"Depende de ti e dos teus objetivos, definimos isso contigo na primeira sessão."}
+    ]
+  };
+  renderVals() {
+    const rv = {};
+    const openForm = (e) => { const r = e && e.currentTarget ? e.currentTarget.getBoundingClientRect() : null; const y = r ? Math.max(0, r.top + window.scrollY - (window.innerHeight > 2000 ? 300 : window.innerHeight / 2)) : window.scrollY; this.setState({ formOpen: true, formScrollY: y }); };
+    const closeForm = () => this.setState({ formOpen: false });
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const motion = (v, d, on) => {
+      if (reduce) return '';
+      const e = 'cubic-bezier(0.22,0.61,0.36,1)';
+      const t = (p, dur, ease) => p + ' ' + dur + 's ' + ease + ' ' + d + 's';
+      if (v === 'marker') return 'background-image:linear-gradient(#D7E590,#D7E590);background-repeat:no-repeat;background-position:0 0;background-size:' + (on ? '100%' : '0%') + ' 100%;transition:' + t('background-size', 1.1, e);
+      if (v === 'wipe' || v === 'wipeR') {
+        const from = v === 'wipe' ? 'inset(100% 0 0 0)' : 'inset(0 0 0 100%)';
+        return 'clip-path:' + (on ? 'inset(0 0 0 0)' : from) + ';transition:' + t('clip-path', 1.2, 'cubic-bezier(0.77,0,0.18,1)');
+      }
+      const from = { up: 'translateY(32px)', left: 'translateX(-48px)', right: 'translateX(48px)', zoom: 'translateY(16px) scale(0.94)' }[v];
+      return 'opacity:' + (on ? '1' : '0') + ';transform:' + (on ? 'none' : from) + ';transition:' + t('opacity', 0.9, 'ease') + ',' + t('transform', 1, e);
+    };
+    Object.keys(this.anim).forEach((k) => { const a = this.anim[k]; rv[k] = motion(a[0], a[1], !!this.state.revealed[k]); });
+    return {
+      formOpen: this.state.formOpen,
+      formTop: (this.state.formScrollY || 0) + 'px',
+      formH: Math.min(window.innerHeight, 900) + 'px',
+      openForm,
+      closeForm,
+      stickyVisible: !this.state.formOpen,
+      testiPrev: () => { const t = document.getElementById('testi-track'); if (t) t.scrollBy({ left: -299, behavior: 'smooth' }); },
+      testiNext: () => { const t = document.getElementById('testi-track'); if (t) t.scrollBy({ left: 299, behavior: 'smooth' }); },
+      rv,
+      faqs: this.state.faqs.map((f, i) => {
+        const open = this.state.openFaq === i;
+        return {
+          q: f.q, a: f.a, num: i + 1, open,
+          rv: motion('up', i * 0.08, !!this.state.revealed['faq-' + i]),
+          sign: open ? "-" : "+",
+          answerStyle: open ? "max-height:400px;opacity:1" : "max-height:0px;opacity:0",
+          toggle: () => this.setState(s => ({ openFaq: s.openFaq === i ? null : i }))
+        };
+      })
+    };
+  }
+}
+</script>
+
+
+</template>
+
+<script>
+(function(){
+  var isM=window.matchMedia('(max-width:899px)').matches;
+  var tpl=document.getElementById(isM?'hp-tpl-m':'hp-tpl-d');
+  var mount=document.getElementById('hp-mount');
+  mount.appendChild(document.importNode(tpl.content,true));
+  var mq=window.matchMedia('(max-width:899px)'); var was=mq.matches;
+  mq.addEventListener('change',function(){ if(mq.matches!==was) location.reload(); });
+  function load(src){ return new Promise(function(res){ var s=document.createElement('script'); s.src=src; s.onload=res; s.onerror=res; document.head.appendChild(s); }); }
+  var R='https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js';
+  var RD='https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js';
+  var RT='https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/dc-runtime.js';
+  var DS='https://cdn.jsdelivr.net/gh/tiago336/assets@ae3c83c2aa08ffb47c87f0d49007c4523f379d8d/hp-2026-12/ds-bundle.js';
+  function boot(){
+    var hasDS=false;
+    var p=Promise.resolve();
+    if(hasDS) p=p.then(function(){ return load(DS); });
+    p.then(function(){ return load(RT); });
+  }
+  if(window.React && window.ReactDOM){ boot(); }
+  else load(R).then(function(){ return load(RD); }).then(boot);
+})();
+</script>
+<script>
+(function(){
+  function ready(fn){ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',fn); else fn(); }
+  ready(function(){
+    var modal=document.getElementById('hp-modal');
+    function openModal(){ if(modal){ modal.classList.add('open'); document.documentElement.style.overflow='hidden'; } }
+    function closeModal(){ if(modal){ modal.classList.remove('open'); document.documentElement.style.overflow=''; } }
+    if(modal){
+      modal.addEventListener('click',function(e){ if(e.target===modal) closeModal(); });
+      modal.querySelectorAll('[data-hp-close]').forEach(function(b){ b.addEventListener('click',closeModal); });
+      document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&modal.classList.contains('open')) closeModal(); });
+    }
+    document.addEventListener('click',function(e){
+      var t=e.target.closest&&e.target.closest('button,a');
+      if(!t) return;
+      var txt=(t.innerText||'').replace(/\s+/g,' ').trim().toLowerCase();
+      if(/quero inscrever-me/.test(txt)){ e.preventDefault(); e.stopPropagation(); parent.postMessage({hp:'hp-lp',type:'open'},'*'); return; }
+    },true);
+  });
+})();
+</script>
+<script>
+(function(){
+  function sendH(){
+    try{ parent.postMessage({hp:'hp-lp', type:'height', h: Math.max(document.body.scrollHeight, document.documentElement.scrollHeight)}, '*'); }catch(e){}
+  }
+  window.addEventListener('load',sendH);
+  setInterval(sendH,700);
+  try{ new ResizeObserver(sendH).observe(document.body); }catch(e){}
+})();
+</script>
+</body>
+</html>
