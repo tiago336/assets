@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HP — Header</title>
+<script src="./support.js"></script>
+  <link rel="stylesheet" href="ds/hpfb/styles.css">
+  <link rel="stylesheet" href="ds/hpfb/tokens/fonts.css">
+  <link rel="stylesheet" href="ds/hpfb/tokens/colors.css">
+  <link rel="stylesheet" href="ds/hpfb/tokens/typography.css">
+  <link rel="stylesheet" href="ds/hpfb/tokens/spacing.css">
+  <link rel="stylesheet" href="ds/hpfb/tokens/effects.css">
+  <link rel="stylesheet" href="ds/hpfb/tokens/base.css">
+  <link rel="stylesheet" href="ds/hpfb/components/fig/fig-tokens.css">
+  <link rel="stylesheet" href="ds/hpfb/components/fig/fig-typography.css">
+  <link rel="stylesheet" href="hp-visita.css">
+  <script src="ds/hpfb/_ds_bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>@font-face{font-family:"Gilroy";src:url("assets/asset-78410fd9e800.otf") format("opentype");font-weight:300;font-style:normal;font-display:swap}@font-face{font-family:"Gilroy";src:url("assets/asset-a737c19356e5.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}@font-face{font-family:"Gilroy";src:url("assets/asset-d294fcd4cff7.otf") format("opentype");font-weight:500;font-style:normal;font-display:swap}@font-face{font-family:"Gilroy";src:url("assets/asset-ebd136c81542.otf") format("opentype");font-weight:800;font-style:normal;font-display:swap}@font-face{font-family:"Silka";src:url("assets/asset-575ba62ec00e.otf") format("opentype");font-weight:400;font-style:normal;font-display:swap}@font-face{font-family:"Silka";src:url("assets/asset-37e37dbd2054.otf") format("opentype");font-weight:400;font-style:italic;font-display:swap}@font-face{font-family:"Silka";src:url("assets/asset-a83ffab7622f.otf") format("opentype");font-weight:900;font-style:normal;font-display:swap}
+html, body { margin: 0; background: #212415; }</style>
+</helmet>
+<div class="hp" style="container-type: inline-size; container-name: hp; padding-top: 16px; font-family: var(--font-core);">
+  <div class="wrap hdr-wrap">
+    <header class="hdr" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 72px; padding: 0 10px 0 28px; border-radius: 999px; background: {{ bg }}; box-shadow: {{ sh }}; transition: background-color 300ms cubic-bezier(.22,1,.36,1), box-shadow 300ms cubic-bezier(.22,1,.36,1);">
+      <a href="#topo" aria-label="HP Fitness Boutique — topo" style="display: flex; align-items: center; text-decoration: none;"><img src="assets/logo-hp-verde-claro.png" alt="HP Fitness Boutique" style="display: block; height: 30px; width: auto;"></a>
+      <sc-if value="{{ showCta }}" hint-placeholder-val="{{ true }}">
+        <div data-spring="" class="cta cta-h" style="display: inline-flex; will-change: transform;"><x-import component-from-global-scope="HPFitnessBoutiqueDesignSystem_4410d8.Button" variant="lime" size="sm" href="#form" hint-size="220px,44px">Marcar a minha visita</x-import></div>
+      </sc-if>
+    </header>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"cta": {"editor": "boolean", "default": true}, "solid": {"editor": "boolean", "default": false}, "$preview": {"width": 1440, "height": 104}}'>
+class Component extends DCLogic {
+  state = { scrolled: false };
+  componentDidMount() {
+    this.onScroll = (e) => { const t = e && e.target && e.target.nodeType === 1 ? e.target.scrollTop : window.scrollY; const s = t > 24; if (s !== this.state.scrolled) this.setState({ scrolled: s }); };
+    document.addEventListener('scroll', this.onScroll, { passive: true, capture: true });
+    this.onScroll();
+  }
+  componentWillUnmount() { document.removeEventListener('scroll', this.onScroll, { capture: true }); }
+  renderVals() {
+    const s = this.state.scrolled || this.props.solid;
+    return {
+      showCta: this.props.cta ?? true,
+      bg: s ? '#212415' : 'rgba(33,36,21,.62)',
+      sh: s ? '0 4px 4px rgba(0,0,0,.25)' : '0 0 0 rgba(0,0,0,0)',
+    };
+  }
+}
+</script>
+</body>
+</html>
